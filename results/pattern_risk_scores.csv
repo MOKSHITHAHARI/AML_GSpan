@@ -1,0 +1,165 @@
+support_sus,edges,pattern_key,support_norm,risk_score
+14,"['ACH_large', 'Credit', 'Cross-border_medium']","['ACH_large', 'Credit', 'Cross-border_medium']",0.0,14.0
+13,"['Cheque_large', 'Cheque_medium', 'Cross-border_medium']","['Cheque_large', 'Cheque_medium', 'Cross-border_medium']",0.0,13.0
+13,"['Credit', 'Cross-border_large', 'Cross-border_medium']","['Credit', 'Cross-border_large', 'Cross-border_medium']",0.0,13.0
+12,"['Cash', 'Cash', 'Cross-border_medium']","['Cash', 'Cash', 'Cross-border_medium']",0.0,12.0
+12,"['ACH_large', 'Cheque_large', 'Cross-border_medium']","['ACH_large', 'Cheque_large', 'Cross-border_medium']",0.0,12.0
+12,"['Cash', 'Cross-border_medium']","['Cash', 'Cross-border_medium']",0.0,12.0
+12,"['Cash', 'Cross-border_medium', 'Cross-border_medium']","['Cash', 'Cross-border_medium', 'Cross-border_medium']",0.0,12.0
+10,"['Cheque_medium', 'Cross-border_large', 'Debit']","['Cheque_medium', 'Cross-border_large', 'Debit']",0.0,10.0
+10,"['ACH_medium', 'Cash', 'Cross-border_medium']","['ACH_medium', 'Cash', 'Cross-border_medium']",0.0,10.0
+10,"['ACH_large', 'Cheque_medium', 'Cross-border_medium']","['ACH_large', 'Cheque_medium', 'Cross-border_medium']",0.0,10.0
+10,"['Cheque_medium', 'Cross-border_large', 'Cross-border_medium']","['Cheque_medium', 'Cross-border_large', 'Cross-border_medium']",0.0,10.0
+10,"['Cash', 'Cross-border_medium', 'Debit']","['Cash', 'Cross-border_medium', 'Debit']",0.0,10.0
+33,"['Cheque_medium', 'Credit', 'Cross-border_medium']","['Cheque_medium', 'Credit', 'Cross-border_medium']",17.0,1.8333333333333333
+33,"['ACH_medium', 'Cheque_medium', 'Cross-border_medium']","['ACH_medium', 'Cheque_medium', 'Cross-border_medium']",17.0,1.8333333333333333
+37,"['ACH_medium', 'Cross-border_medium', 'Debit']","['ACH_medium', 'Cross-border_medium', 'Debit']",21.0,1.6818181818181819
+33,"['Cheque_medium', 'Cross-border_medium', 'Debit']","['Cheque_medium', 'Cross-border_medium', 'Debit']",20.0,1.5714285714285714
+37,"['ACH_medium', 'Credit', 'Cross-border_medium']","['ACH_medium', 'Credit', 'Cross-border_medium']",23.0,1.5416666666666667
+36,"['ACH_medium', 'Cheque_medium', 'Debit']","['ACH_medium', 'Cheque_medium', 'Debit']",26.0,1.3333333333333333
+44,"['ACH_medium', 'Cross-border_medium']","['ACH_medium', 'Cross-border_medium']",32.0,1.3333333333333333
+16,"['ACH_large', 'Cross-border_medium', 'Debit']","['ACH_large', 'Cross-border_medium', 'Debit']",11.0,1.3333333333333333
+44,"['ACH_medium', 'ACH_medium', 'Cross-border_medium']","['ACH_medium', 'ACH_medium', 'Cross-border_medium']",32.0,1.3333333333333333
+44,"['ACH_medium', 'Cross-border_medium', 'Cross-border_medium']","['ACH_medium', 'Cross-border_medium', 'Cross-border_medium']",32.0,1.3333333333333333
+37,"['Cheque_medium', 'Credit', 'Debit']","['Cheque_medium', 'Credit', 'Debit']",27.0,1.3214285714285714
+38,"['Cheque_medium', 'Cheque_medium', 'Cross-border_medium']","['Cheque_medium', 'Cheque_medium', 'Cross-border_medium']",28.0,1.3103448275862069
+38,"['Cheque_medium', 'Cross-border_medium']","['Cheque_medium', 'Cross-border_medium']",28.0,1.3103448275862069
+38,"['Cheque_medium', 'Cross-border_medium', 'Cross-border_medium']","['Cheque_medium', 'Cross-border_medium', 'Cross-border_medium']",28.0,1.3103448275862069
+44,"['ACH_medium', 'Credit', 'Debit']","['ACH_medium', 'Credit', 'Debit']",33.0,1.2941176470588236
+42,"['Credit', 'Cross-border_medium', 'Debit']","['Credit', 'Cross-border_medium', 'Debit']",32.0,1.2727272727272727
+19,"['ACH_large', 'Cross-border_medium']","['ACH_large', 'Cross-border_medium']",14.0,1.2666666666666666
+19,"['ACH_large', 'ACH_large', 'Cross-border_medium']","['ACH_large', 'ACH_large', 'Cross-border_medium']",14.0,1.2666666666666666
+19,"['ACH_large', 'Cross-border_medium', 'Cross-border_medium']","['ACH_large', 'Cross-border_medium', 'Cross-border_medium']",14.0,1.2666666666666666
+16,"['Cross-border_large', 'Cross-border_medium', 'Debit']","['Cross-border_large', 'Cross-border_medium', 'Debit']",12.0,1.2307692307692308
+38,"['ACH_medium', 'Cheque_medium', 'Credit']","['ACH_medium', 'Cheque_medium', 'Credit']",30.0,1.2258064516129032
+17,"['Cheque_large', 'Cheque_medium', 'Credit']","['Cheque_large', 'Cheque_medium', 'Credit']",13.0,1.2142857142857142
+48,"['Credit', 'Credit', 'Cross-border_medium']","['Credit', 'Credit', 'Cross-border_medium']",40.0,1.170731707317073
+48,"['Credit', 'Cross-border_medium']","['Credit', 'Cross-border_medium']",40.0,1.170731707317073
+48,"['Credit', 'Cross-border_medium', 'Cross-border_medium']","['Credit', 'Cross-border_medium', 'Cross-border_medium']",40.0,1.170731707317073
+15,"['ACH_large', 'ACH_medium', 'Cross-border_medium']","['ACH_large', 'ACH_medium', 'Cross-border_medium']",12.0,1.1538461538461537
+15,"['ACH_medium', 'Cheque_large', 'Cheque_medium']","['ACH_medium', 'Cheque_large', 'Cheque_medium']",12.0,1.1538461538461537
+15,"['ACH_medium', 'Cheque_large', 'Cross-border_medium']","['ACH_medium', 'Cheque_large', 'Cross-border_medium']",12.0,1.1538461538461537
+17,"['Cheque_large', 'Credit', 'Cross-border_medium']","['Cheque_large', 'Credit', 'Cross-border_medium']",14.0,1.1333333333333333
+18,"['Cross-border_large', 'Cross-border_large', 'Cross-border_medium']","['Cross-border_large', 'Cross-border_large', 'Cross-border_medium']",15.0,1.125
+18,"['Cross-border_large', 'Cross-border_medium']","['Cross-border_large', 'Cross-border_medium']",15.0,1.125
+18,"['ACH_large', 'Cheque_large', 'Debit']","['ACH_large', 'Cheque_large', 'Debit']",15.0,1.125
+18,"['Cross-border_large', 'Cross-border_medium', 'Cross-border_medium']","['Cross-border_large', 'Cross-border_medium', 'Cross-border_medium']",15.0,1.125
+51,"['Cross-border_medium', 'Debit']","['Cross-border_medium', 'Debit']",45.0,1.108695652173913
+51,"['Cross-border_medium', 'Cross-border_medium', 'Debit']","['Cross-border_medium', 'Cross-border_medium', 'Debit']",45.0,1.108695652173913
+51,"['Cross-border_medium', 'Debit', 'Debit']","['Cross-border_medium', 'Debit', 'Debit']",45.0,1.108695652173913
+13,"['ACH_medium', 'ACH_medium', 'Cash']","['ACH_medium', 'ACH_medium', 'Cash']",11.0,1.0833333333333333
+13,"['ACH_medium', 'Cash', 'Cash']","['ACH_medium', 'Cash', 'Cash']",11.0,1.0833333333333333
+13,"['ACH_medium', 'Cash']","['ACH_medium', 'Cash']",11.0,1.0833333333333333
+42,"['Cheque_medium', 'Debit']","['Cheque_medium', 'Debit']",38.0,1.0769230769230769
+42,"['Cheque_medium', 'Debit', 'Debit']","['Cheque_medium', 'Debit', 'Debit']",38.0,1.0769230769230769
+42,"['Cheque_medium', 'Cheque_medium', 'Debit']","['Cheque_medium', 'Cheque_medium', 'Debit']",38.0,1.0769230769230769
+15,"['ACH_large', 'Cheque_large', 'Credit']","['ACH_large', 'Cheque_large', 'Credit']",13.0,1.0714285714285714
+16,"['ACH_large', 'ACH_medium', 'Cheque_large']","['ACH_large', 'ACH_medium', 'Cheque_large']",14.0,1.0666666666666667
+20,"['Cheque_large', 'Cheque_large', 'Cross-border_medium']","['Cheque_large', 'Cheque_large', 'Cross-border_medium']",18.0,1.0526315789473684
+20,"['ACH_large', 'ACH_medium', 'Credit']","['ACH_large', 'ACH_medium', 'Credit']",18.0,1.0526315789473684
+20,"['Cheque_large', 'Cross-border_medium']","['Cheque_large', 'Cross-border_medium']",18.0,1.0526315789473684
+20,"['Cheque_large', 'Cross-border_medium', 'Cross-border_medium']","['Cheque_large', 'Cross-border_medium', 'Cross-border_medium']",18.0,1.0526315789473684
+21,"['ACH_large', 'Credit', 'Debit']","['ACH_large', 'Credit', 'Debit']",19.0,1.05
+43,"['ACH_medium', 'Cheque_medium']","['ACH_medium', 'Cheque_medium']",41.0,1.0238095238095237
+43,"['ACH_medium', 'Cheque_medium', 'Cheque_medium']","['ACH_medium', 'Cheque_medium', 'Cheque_medium']",41.0,1.0238095238095237
+43,"['ACH_medium', 'ACH_medium', 'Cheque_medium']","['ACH_medium', 'ACH_medium', 'Cheque_medium']",41.0,1.0238095238095237
+16,"['Cheque_large', 'Cross-border_medium', 'Debit']","['Cheque_large', 'Cross-border_medium', 'Debit']",15.0,1.0
+44,"['Cheque_medium', 'Credit', 'Credit']","['Cheque_medium', 'Credit', 'Credit']",43.0,1.0
+28,"['ACH_large', 'ACH_large', 'Debit']","['ACH_large', 'ACH_large', 'Debit']",27.0,1.0
+28,"['ACH_large', 'Debit', 'Debit']","['ACH_large', 'Debit', 'Debit']",27.0,1.0
+21,"['ACH_large', 'Cheque_large']","['ACH_large', 'Cheque_large']",20.0,1.0
+44,"['Cheque_medium', 'Cheque_medium', 'Credit']","['Cheque_medium', 'Cheque_medium', 'Credit']",43.0,1.0
+21,"['ACH_large', 'Cheque_large', 'Cheque_large']","['ACH_large', 'Cheque_large', 'Cheque_large']",20.0,1.0
+44,"['Cheque_medium', 'Credit']","['Cheque_medium', 'Credit']",43.0,1.0
+21,"['ACH_large', 'ACH_large', 'Cheque_large']","['ACH_large', 'ACH_large', 'Cheque_large']",20.0,1.0
+20,"['ACH_large', 'ACH_medium', 'Debit']","['ACH_large', 'ACH_medium', 'Debit']",19.0,1.0
+11,"['ACH_medium', 'Cross-border_large', 'Cross-border_medium']","['ACH_medium', 'Cross-border_large', 'Cross-border_medium']",10.0,1.0
+19,"['ACH_medium', 'Cheque_large', 'Debit']","['ACH_medium', 'Cheque_large', 'Debit']",18.0,1.0
+28,"['ACH_large', 'Debit']","['ACH_large', 'Debit']",27.0,1.0
+20,"['ACH_medium', 'Cheque_large', 'Credit']","['ACH_medium', 'Cheque_large', 'Credit']",19.0,1.0
+49,"['ACH_medium', 'Debit', 'Debit']","['ACH_medium', 'Debit', 'Debit']",50.0,0.9607843137254902
+49,"['ACH_medium', 'Debit']","['ACH_medium', 'Debit']",50.0,0.9607843137254902
+49,"['ACH_medium', 'ACH_medium', 'Debit']","['ACH_medium', 'ACH_medium', 'Debit']",50.0,0.9607843137254902
+19,"['Cheque_large', 'Cheque_large', 'Cheque_medium']","['Cheque_large', 'Cheque_large', 'Cheque_medium']",19.0,0.95
+19,"['Cheque_large', 'Cheque_medium']","['Cheque_large', 'Cheque_medium']",19.0,0.95
+19,"['Cheque_large', 'Cheque_medium', 'Cheque_medium']","['Cheque_large', 'Cheque_medium', 'Cheque_medium']",19.0,0.95
+17,"['Cross-border_large', 'Debit']","['Cross-border_large', 'Debit']",17.0,0.9444444444444444
+17,"['Cross-border_large', 'Cross-border_large', 'Debit']","['Cross-border_large', 'Cross-border_large', 'Debit']",17.0,0.9444444444444444
+17,"['Cross-border_large', 'Debit', 'Debit']","['Cross-border_large', 'Debit', 'Debit']",17.0,0.9444444444444444
+16,"['Cheque_large', 'Cheque_medium', 'Debit']","['Cheque_large', 'Cheque_medium', 'Debit']",16.0,0.9411764705882353
+14,"['ACH_large', 'Cheque_medium', 'Credit']","['ACH_large', 'Cheque_medium', 'Credit']",14.0,0.9333333333333333
+13,"['Credit', 'Cross-border_large', 'Debit']","['Credit', 'Cross-border_large', 'Debit']",13.0,0.9285714285714286
+24,"['ACH_large', 'Credit', 'Credit']","['ACH_large', 'Credit', 'Credit']",25.0,0.9230769230769231
+24,"['ACH_large', 'Credit']","['ACH_large', 'Credit']",25.0,0.9230769230769231
+24,"['ACH_large', 'ACH_large', 'ACH_medium']","['ACH_large', 'ACH_large', 'ACH_medium']",25.0,0.9230769230769231
+24,"['ACH_large', 'ACH_medium']","['ACH_large', 'ACH_medium']",25.0,0.9230769230769231
+24,"['ACH_large', 'ACH_large', 'Credit']","['ACH_large', 'ACH_large', 'Credit']",25.0,0.9230769230769231
+24,"['ACH_large', 'ACH_medium', 'ACH_medium']","['ACH_large', 'ACH_medium', 'ACH_medium']",25.0,0.9230769230769231
+22,"['Cheque_large', 'Credit', 'Debit']","['Cheque_large', 'Credit', 'Debit']",23.0,0.9166666666666666
+11,"['Cheque_medium', 'Cross-border_large']","['Cheque_medium', 'Cross-border_large']",11.0,0.9166666666666666
+11,"['Cheque_medium', 'Cheque_medium', 'Cross-border_large']","['Cheque_medium', 'Cheque_medium', 'Cross-border_large']",11.0,0.9166666666666666
+11,"['Cheque_medium', 'Cross-border_large', 'Cross-border_large']","['Cheque_medium', 'Cross-border_large', 'Cross-border_large']",11.0,0.9166666666666666
+10,"['ACH_medium', 'Cross-border_large', 'Debit']","['ACH_medium', 'Cross-border_large', 'Debit']",10.0,0.9090909090909091
+16,"['ACH_large', 'ACH_medium', 'Cheque_medium']","['ACH_large', 'ACH_medium', 'Cheque_medium']",17.0,0.8888888888888888
+62,['Cross-border_medium'],['Cross-border_medium'],71.0,0.8611111111111112
+62,"['Cross-border_medium', 'Cross-border_medium']","['Cross-border_medium', 'Cross-border_medium']",71.0,0.8611111111111112
+62,"['Cross-border_medium', 'Cross-border_medium', 'Cross-border_medium']","['Cross-border_medium', 'Cross-border_medium', 'Cross-border_medium']",71.0,0.8611111111111112
+24,"['ACH_medium', 'ACH_medium', 'Cheque_large']","['ACH_medium', 'ACH_medium', 'Cheque_large']",27.0,0.8571428571428571
+24,"['ACH_medium', 'Cheque_large']","['ACH_medium', 'Cheque_large']",27.0,0.8571428571428571
+24,"['ACH_medium', 'Cheque_large', 'Cheque_large']","['ACH_medium', 'Cheque_large', 'Cheque_large']",27.0,0.8571428571428571
+49,"['ACH_medium', 'ACH_medium', 'Credit']","['ACH_medium', 'ACH_medium', 'Credit']",57.0,0.8448275862068966
+49,"['ACH_medium', 'Credit', 'Credit']","['ACH_medium', 'Credit', 'Credit']",57.0,0.8448275862068966
+49,"['ACH_medium', 'Credit']","['ACH_medium', 'Credit']",57.0,0.8448275862068966
+14,"['Credit', 'Cross-border_large']","['Credit', 'Cross-border_large']",16.0,0.8235294117647058
+14,"['ACH_large', 'Cheque_medium', 'Debit']","['ACH_large', 'Cheque_medium', 'Debit']",16.0,0.8235294117647058
+14,"['Credit', 'Credit', 'Cross-border_large']","['Credit', 'Credit', 'Cross-border_large']",16.0,0.8235294117647058
+14,"['Credit', 'Cross-border_large', 'Cross-border_large']","['Credit', 'Cross-border_large', 'Cross-border_large']",16.0,0.8235294117647058
+27,"['Cheque_large', 'Cheque_large', 'Debit']","['Cheque_large', 'Cheque_large', 'Debit']",32.0,0.8181818181818182
+27,"['Cheque_large', 'Debit']","['Cheque_large', 'Debit']",32.0,0.8181818181818182
+27,"['Cheque_large', 'Debit', 'Debit']","['Cheque_large', 'Debit', 'Debit']",32.0,0.8181818181818182
+12,"['Cash', 'Debit']","['Cash', 'Debit']",14.0,0.8
+12,"['Cash', 'Debit', 'Debit']","['Cash', 'Debit', 'Debit']",14.0,0.8
+12,"['Cash', 'Cash', 'Debit']","['Cash', 'Cash', 'Debit']",14.0,0.8
+11,"['ACH_large', 'Cheque_large', 'Cheque_medium']","['ACH_large', 'Cheque_large', 'Cheque_medium']",13.0,0.7857142857142857
+56,"['Credit', 'Debit']","['Credit', 'Debit']",71.0,0.7777777777777778
+56,"['Credit', 'Debit', 'Debit']","['Credit', 'Debit', 'Debit']",71.0,0.7777777777777778
+56,"['Credit', 'Credit', 'Debit']","['Credit', 'Credit', 'Debit']",71.0,0.7777777777777778
+17,"['ACH_large', 'Cheque_medium', 'Cheque_medium']","['ACH_large', 'Cheque_medium', 'Cheque_medium']",21.0,0.7727272727272727
+17,"['ACH_large', 'Cheque_medium']","['ACH_large', 'Cheque_medium']",21.0,0.7727272727272727
+17,"['ACH_large', 'ACH_large', 'Cheque_medium']","['ACH_large', 'ACH_large', 'Cheque_medium']",21.0,0.7727272727272727
+12,"['ACH_medium', 'Cross-border_large', 'Cross-border_large']","['ACH_medium', 'Cross-border_large', 'Cross-border_large']",15.0,0.75
+12,"['Cash', 'Cheque_medium', 'Cheque_medium']","['Cash', 'Cheque_medium', 'Cheque_medium']",15.0,0.75
+12,"['Cash', 'Cheque_medium']","['Cash', 'Cheque_medium']",15.0,0.75
+12,"['Cash', 'Cash', 'Cheque_medium']","['Cash', 'Cash', 'Cheque_medium']",15.0,0.75
+12,"['ACH_medium', 'Cross-border_large']","['ACH_medium', 'Cross-border_large']",15.0,0.75
+12,"['ACH_medium', 'ACH_medium', 'Cross-border_large']","['ACH_medium', 'ACH_medium', 'Cross-border_large']",15.0,0.75
+26,"['Cheque_large', 'Credit', 'Credit']","['Cheque_large', 'Credit', 'Credit']",34.0,0.7428571428571429
+26,"['Cheque_large', 'Credit']","['Cheque_large', 'Credit']",34.0,0.7428571428571429
+26,"['Cheque_large', 'Cheque_large', 'Credit']","['Cheque_large', 'Cheque_large', 'Credit']",34.0,0.7428571428571429
+33,"['ACH_large', 'ACH_large', 'ACH_large']","['ACH_large', 'ACH_large', 'ACH_large']",44.0,0.7333333333333333
+33,"['ACH_large', 'ACH_large']","['ACH_large', 'ACH_large']",44.0,0.7333333333333333
+33,['ACH_large'],['ACH_large'],44.0,0.7333333333333333
+11,"['Cash', 'Credit', 'Credit']","['Cash', 'Credit', 'Credit']",16.0,0.6470588235294118
+11,"['Cash', 'Credit']","['Cash', 'Credit']",16.0,0.6470588235294118
+11,"['Cash', 'Cash', 'Credit']","['Cash', 'Cash', 'Credit']",16.0,0.6470588235294118
+30,"['Cash', 'Cash']","['Cash', 'Cash']",47.0,0.625
+30,['Cash'],['Cash'],47.0,0.625
+30,"['Cash', 'Cash', 'Cash']","['Cash', 'Cash', 'Cash']",47.0,0.625
+60,['ACH_medium'],['ACH_medium'],100.0,0.594059405940594
+60,"['ACH_medium', 'ACH_medium', 'ACH_medium']","['ACH_medium', 'ACH_medium', 'ACH_medium']",100.0,0.594059405940594
+60,"['ACH_medium', 'ACH_medium']","['ACH_medium', 'ACH_medium']",100.0,0.594059405940594
+52,['Cheque_medium'],['Cheque_medium'],89.0,0.5777777777777777
+52,"['Cheque_medium', 'Cheque_medium', 'Cheque_medium']","['Cheque_medium', 'Cheque_medium', 'Cheque_medium']",89.0,0.5777777777777777
+52,"['Cheque_medium', 'Cheque_medium']","['Cheque_medium', 'Cheque_medium']",89.0,0.5777777777777777
+19,"['Cross-border_large', 'Cross-border_large']","['Cross-border_large', 'Cross-border_large']",32.0,0.5757575757575758
+19,"['Cross-border_large', 'Cross-border_large', 'Cross-border_large']","['Cross-border_large', 'Cross-border_large', 'Cross-border_large']",32.0,0.5757575757575758
+19,['Cross-border_large'],['Cross-border_large'],32.0,0.5757575757575758
+34,"['Cheque_large', 'Cheque_large']","['Cheque_large', 'Cheque_large']",62.0,0.5396825396825397
+34,"['Cheque_large', 'Cheque_large', 'Cheque_large']","['Cheque_large', 'Cheque_large', 'Cheque_large']",62.0,0.5396825396825397
+34,['Cheque_large'],['Cheque_large'],62.0,0.5396825396825397
+70,['Debit'],['Debit'],131.0,0.5303030303030303
+70,"['Debit', 'Debit']","['Debit', 'Debit']",131.0,0.5303030303030303
+70,"['Debit', 'Debit', 'Debit']","['Debit', 'Debit', 'Debit']",131.0,0.5303030303030303
+66,"['Credit', 'Credit', 'Credit']","['Credit', 'Credit', 'Credit']",140.0,0.46808510638297873
+66,"['Credit', 'Credit']","['Credit', 'Credit']",140.0,0.46808510638297873
+66,['Credit'],['Credit'],140.0,0.46808510638297873

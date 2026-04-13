@@ -1,0 +1,3448 @@
+t # 39126008
+v 0 UK
+v 1 UK
+v 2 Spain
+e 0 1 Debit card_medium
+e 0 2 Cross-border_medium
+t # 196298823
+v 0 UK
+v 1 UK
+v 2 UK
+v 3 UK
+v 4 UK
+e 0 2 Cheque_large
+e 0 3 Credit card_medium
+e 0 4 Debit card_medium
+e 1 0 Cheque_large
+t # 216236909
+v 0 UK
+v 1 UK
+v 2 UK
+v 3 UK
+v 4 UK
+e 0 2 ACH_small
+e 0 3 Debit card_medium
+e 0 4 Credit card_medium
+e 1 0 Cross-border_medium
+t # 228469850
+v 0 UK
+v 1 UK
+v 2 India
+e 0 1 ACH_medium
+e 0 2 Cross-border_medium
+t # 296807443
+v 0 UK
+v 1 UK
+v 2 UK
+e 0 1 Credit card_large
+e 0 2 Debit card_large
+e 0 2 Credit card_large
+t # 341022135
+v 0 UK
+v 1 UK
+e 0 1 Cash Withdrawal_small
+t # 361478571
+v 0 UK
+v 1 Morocco
+v 2 Turkey
+v 3 UK
+v 4 Mexico
+v 5 UK
+v 6 UK
+v 7 Mexico
+v 8 Albania
+v 9 UAE
+v 10 UAE
+e 0 1 Cross-border_large
+e 0 2 Cross-border_medium
+e 0 3 Credit card_small
+e 0 4 Cross-border_medium
+e 0 5 ACH_medium
+e 0 6 Debit card_medium
+e 0 7 Cross-border_large
+e 0 8 Cross-border_medium
+e 0 9 Cross-border_medium
+e 0 10 Cross-border_large
+t # 441959879
+v 0 UK
+v 1 Morocco
+e 0 1 Cross-border_large
+t # 472711138
+v 0 UK
+v 1 UK
+v 2 UK
+e 0 1 Debit card_large
+e 0 2 Credit card_medium
+t # 545219210
+v 0 UK
+v 1 UK
+v 2 UK
+v 3 UK
+v 4 UK
+e 0 1 Cheque_large
+e 0 2 ACH_medium
+e 0 3 ACH_large
+e 0 4 Credit card_medium
+t # 591979175
+v 0 UK
+v 1 UK
+e 0 1 Debit card_medium
+t # 604321999
+v 0 UK
+v 1 UK
+e 0 1 Cash Withdrawal_small
+t # 619958215
+v 0 UK
+v 1 UK
+v 2 UK
+e 0 2 Debit card_medium
+e 1 0 Debit card_medium
+t # 624919155
+v 0 UK
+v 1 UK
+e 0 1 Cheque_medium
+t # 670416409
+v 0 UK
+v 1 UK
+v 2 UK
+v 3 UK
+v 4 UK
+v 5 UK
+e 0 1 Cheque_medium
+e 1 2 ACH_medium
+e 1 3 ACH_medium
+e 1 4 Credit card_medium
+e 1 5 ACH_medium
+e 1 5 Cheque_medium
+t # 705074101
+v 0 UK
+v 1 UK
+v 2 UK
+e 0 2 Debit card_medium
+e 1 0 Credit card_medium
+t # 780207654
+v 0 UK
+v 1 UK
+v 2 UK
+e 0 2 Debit card_medium
+e 1 0 Debit card_large
+t # 804673744
+v 0 UK
+v 1 UK
+e 0 1 Credit card_small
+t # 804796395
+v 0 UK
+v 1 UK
+v 2 UK
+v 3 UK
+e 0 3 Debit card_large
+e 1 0 Cheque_medium
+e 2 0 ACH_medium
+t # 846832380
+v 0 UK
+v 1 UK
+e 0 1 Cash Withdrawal_small
+t # 863167155
+v 0 UK
+v 1 UK
+e 0 1 Debit card_medium
+t # 879666223
+v 0 UK
+v 1 UK
+v 2 UK
+v 3 UK
+v 4 UK
+v 5 UK
+v 6 UK
+v 7 UK
+v 8 UK
+v 9 UK
+v 10 UK
+v 11 UK
+v 12 UK
+v 13 UK
+v 14 UK
+e 0 7 Cross-border_medium
+e 0 8 Debit card_large
+e 0 9 Debit card_large
+e 0 10 Cheque_medium
+e 0 11 Debit card_large
+e 0 12 ACH_medium
+e 1 0 Debit card_medium
+e 2 0 Cheque_medium
+e 3 0 Credit card_large
+e 4 0 ACH_medium
+e 5 0 ACH_medium
+e 6 0 Credit card_medium
+e 6 13 Cheque_medium
+e 6 14 ACH_large
+t # 942615773
+v 0 UK
+v 1 UK
+v 2 Turkey
+v 3 UK
+v 4 UK
+v 5 UK
+v 6 UK
+v 7 UK
+v 8 UK
+v 9 UK
+v 10 UK
+v 11 UK
+v 12 UK
+v 13 UK
+v 14 UK
+v 15 UK
+v 16 UK
+v 17 UK
+v 18 UK
+v 19 Austria
+v 20 Albania
+v 21 UK
+e 0 20 Cross-border_medium
+e 1 20 Cross-border_medium
+e 2 20 Cross-border_medium
+e 3 20 Cross-border_medium
+e 4 20 Cross-border_medium
+e 5 20 Cross-border_medium
+e 6 20 Cross-border_medium
+e 7 20 Cross-border_medium
+e 8 20 Cross-border_medium
+e 9 20 Cross-border_medium
+e 10 20 Cross-border_medium
+e 11 20 Cross-border_medium
+e 12 20 Cross-border_medium
+e 13 20 Cross-border_medium
+e 14 20 Cross-border_medium
+e 15 20 Cross-border_medium
+e 16 20 Cross-border_medium
+e 17 20 Cross-border_medium
+e 17 21 Credit card_medium
+e 18 20 Cross-border_medium
+e 19 20 Cross-border_medium
+t # 944098747
+v 0 UK
+v 1 UK
+v 2 UK
+v 3 Albania
+v 4 UK
+e 0 2 Credit card_medium
+e 1 2 Debit card_medium
+e 2 3 Cross-border_medium
+e 2 4 Debit card_medium
+t # 1027600333
+v 0 UK
+v 1 UK
+e 0 1 Cheque_large
+t # 1086539411
+v 0 UK
+v 1 UK
+v 2 UK
+v 3 UK
+e 0 3 ACH_medium
+e 1 0 ACH_medium
+e 2 0 Cheque_small
+t # 1116128596
+v 0 UK
+v 1 UK
+v 2 UK
+e 0 2 Debit card_large
+e 0 2 Cheque_large
+e 1 2 Debit card_large
+t # 1122736822
+v 0 UK
+v 1 UK
+v 2 UK
+v 3 UK
+v 4 UK
+v 5 UK
+v 6 UK
+v 7 UK
+v 8 UK
+v 9 UK
+v 10 UK
+v 11 UK
+v 12 UK
+v 13 UK
+v 14 UK
+v 15 UK
+e 0 1 Debit card_medium
+e 0 2 Credit card_medium
+e 0 4 Cheque_large
+e 0 3 Credit card_large
+e 1 5 Credit card_medium
+e 1 6 Debit card_medium
+e 1 7 Credit card_medium
+e 2 8 ACH_medium
+e 2 9 Cheque_medium
+e 2 10 ACH_medium
+e 3 11 Cheque_large
+e 3 12 ACH_large
+e 3 13 Debit card_large
+e 3 14 Credit card_large
+e 3 15 Credit card_large
+t # 1156079005
+v 0 UK
+v 1 UK
+e 0 1 Credit card_medium
+t # 1223671731
+v 0 UK
+v 1 UK
+v 2 UK
+v 3 UK
+v 4 UK
+v 5 UK
+e 0 3 Debit card_large
+e 0 4 Credit card_large
+e 0 5 Debit card_medium
+e 1 0 Cross-border_large
+e 2 0 Cross-border_large
+t # 1257495908
+v 0 UK
+v 1 UK
+v 2 UK
+v 3 UK
+e 0 2 Cheque_medium
+e 0 3 ACH_medium
+e 1 0 ACH_medium
+t # 1298071427
+v 0 UK
+v 1 USA
+v 2 USA
+v 3 India
+v 4 UK
+v 5 UK
+v 6 UK
+v 7 UK
+v 8 UK
+v 9 UK
+e 0 1 Cross-border_medium
+e 0 2 Cross-border_medium
+e 0 3 Cross-border_medium
+e 0 4 Debit card_medium
+e 0 5 Debit card_medium
+e 0 6 Cheque_small
+e 0 7 Debit card_medium
+e 0 8 Debit card_medium
+e 0 9 Credit card_medium
+t # 1303860575
+v 0 UK
+v 1 UK
+v 2 UK
+e 0 1 Credit card_small
+e 0 2 Debit card_medium
+t # 1416418992
+v 0 UK
+v 1 UK
+v 2 UK
+v 3 UK
+v 4 UK
+v 5 UK
+v 6 UK
+v 7 UK
+v 8 UK
+v 9 UK
+v 10 UK
+v 11 Albania
+v 12 UK
+v 13 UK
+v 14 UK
+v 15 UK
+v 16 UK
+v 17 UK
+v 18 UK
+v 19 UK
+v 20 Spain
+v 21 UK
+e 0 2 Cheque_medium
+e 0 4 Cross-border_medium
+e 0 11 Cross-border_medium
+e 0 12 Debit card_medium
+e 0 13 Cheque_large
+e 0 14 ACH_large
+e 0 10 Cross-border_medium
+e 0 15 Debit card_small
+e 1 0 Cash Deposit_medium
+e 2 16 Cheque_small
+e 2 17 ACH_medium
+e 3 0 Cash Deposit_large
+e 4 18 Debit card_medium
+e 4 19 Cheque_medium
+e 5 10 Debit card_medium
+e 6 0 Cash Deposit_large
+e 7 0 Cash Deposit_medium
+e 8 0 Cash Deposit_medium
+e 8 20 Cross-border_large
+e 9 0 Cash Deposit_medium
+e 10 21 Cheque_medium
+t # 1423145503
+v 0 UK
+v 1 UK
+v 2 UK
+e 0 1 Credit card_small
+e 0 2 ACH_small
+t # 1437856590
+v 0 UK
+v 1 UK
+e 0 1 Credit card_medium
+e 0 1 Debit card_medium
+t # 1472624642
+v 0 UK
+v 1 UK
+v 2 UK
+v 3 Switzerland
+e 0 3 Cross-border_large
+e 1 0 Cheque_large
+e 2 0 Credit card_medium
+t # 1544519990
+v 0 UK
+v 1 UK
+v 2 UK
+v 3 UK
+v 4 UK
+v 5 UK
+v 6 UK
+e 0 1 Cheque_large
+e 0 4 Credit card_medium
+e 0 5 Debit card_small
+e 1 6 ACH_medium
+e 2 1 ACH_medium
+e 3 1 Debit card_large
+t # 1557964273
+v 0 UK
+v 1 UK
+e 0 1 ACH_medium
+t # 1663502232
+v 0 UK
+v 1 UK
+e 0 1 Debit card_medium
+e 1 0 Credit card_medium
+t # 1682971748
+v 0 Germany
+v 1 UK
+v 2 UK
+e 0 2 Cross-border_medium
+e 1 0 ACH_medium
+t # 1750168908
+v 0 UK
+v 1 UK
+v 2 Turkey
+v 3 Albania
+v 4 Turkey
+v 5 Turkey
+v 6 Morocco
+e 0 2 Cross-border_medium
+e 0 3 Cross-border_medium
+e 0 4 Cross-border_medium
+e 0 5 Cross-border_medium
+e 0 1 Credit card_medium
+e 0 6 Cross-border_small
+e 1 0 Debit card_medium
+t # 1830291583
+v 0 UK
+v 1 UK
+v 2 UK
+e 0 1 Cross-border_medium
+e 1 2 Debit card_small
+t # 1886868543
+v 0 UK
+v 1 UK
+v 2 UK
+e 0 2 Credit card_medium
+e 1 0 Cash Deposit_medium
+t # 1976350519
+v 0 UK
+v 1 UK
+v 2 UK
+v 3 UK
+e 0 1 Cheque_medium
+e 0 2 Cheque_large
+e 0 2 ACH_large
+e 0 3 ACH_large
+t # 1985524610
+v 0 UK
+v 1 UK
+v 2 UK
+v 3 UK
+v 4 UK
+e 0 1 ACH_medium
+e 0 2 Debit card_medium
+e 0 3 Cash Withdrawal_small
+e 0 4 Cheque_large
+t # 1985735873
+v 0 UK
+v 1 UK
+v 2 UK
+v 3 UK
+e 0 1 ACH_medium
+e 1 2 Credit card_medium
+e 1 3 ACH_large
+t # 2029161141
+v 0 UK
+v 1 UK
+v 2 UK
+v 3 UK
+v 4 Pakistan
+v 5 UK
+v 6 UK
+v 7 UK
+v 8 UK
+v 9 UK
+v 10 Netherlands
+v 11 UK
+v 12 UK
+v 13 UK
+v 14 UK
+v 15 UK
+v 16 UK
+v 17 UK
+v 18 UK
+v 19 UK
+v 20 UK
+v 21 UK
+v 22 UK
+v 23 UK
+v 24 UK
+v 25 UK
+e 0 23 Cheque_medium
+e 1 23 Credit card_medium
+e 2 24 Credit card_large
+e 2 23 Debit card_medium
+e 2 25 Debit card_large
+e 3 23 Credit card_medium
+e 4 23 Cross-border_medium
+e 5 23 ACH_medium
+e 6 23 Debit card_medium
+e 7 23 Cross-border_medium
+e 8 23 Cheque_medium
+e 9 23 Debit card_medium
+e 10 23 Cross-border_medium
+e 11 23 Cheque_medium
+e 12 23 Debit card_medium
+e 13 23 ACH_medium
+e 14 23 Cheque_medium
+e 15 23 Debit card_medium
+e 16 23 ACH_medium
+e 17 23 Cross-border_medium
+e 18 23 Cheque_medium
+e 19 23 Cheque_medium
+e 20 23 Credit card_medium
+e 21 23 Cheque_medium
+e 22 23 Credit card_medium
+t # 2031714620
+v 0 UK
+v 1 UK
+v 2 UK
+e 0 1 Credit card_large
+e 0 2 ACH_medium
+t # 2077316155
+v 0 UK
+v 1 UK
+e 0 1 ACH_small
+t # 2089767996
+v 0 UK
+v 1 UK
+v 2 UK
+v 3 UK
+e 0 1 ACH_medium
+e 0 2 Credit card_large
+e 0 3 ACH_medium
+t # 2123034566
+v 0 UK
+v 1 UK
+v 2 UK
+e 0 1 Credit card_small
+e 0 2 Cheque_small
+t # 2128500197
+v 0 UK
+v 1 France
+v 2 UK
+v 3 UK
+v 4 UK
+v 5 UK
+v 6 UK
+v 7 UK
+v 8 UK
+v 9 UK
+v 10 UK
+v 11 UK
+v 12 UK
+e 0 2 Credit card_medium
+e 0 3 Credit card_medium
+e 0 4 Cheque_medium
+e 0 5 Debit card_large
+e 1 6 Cheque_medium
+e 1 0 Cross-border_medium
+e 1 7 Debit card_medium
+e 1 8 Cross-border_large
+e 1 9 Cross-border_medium
+e 1 10 Cheque_large
+e 1 11 Cross-border_medium
+e 1 12 Cross-border_medium
+t # 2146905177
+v 0 UK
+v 1 UK
+e 0 1 ACH_medium
+t # 2173877430
+v 0 UK
+v 1 UK
+v 2 UK
+v 3 UK
+v 4 UK
+v 5 UK
+v 6 UK
+v 7 UK
+v 8 UK
+v 9 UK
+e 0 3 Cheque_large
+e 1 6 Debit card_medium
+e 1 2 Debit card_large
+e 1 3 Credit card_medium
+e 2 7 Cheque_large
+e 3 7 ACH_large
+e 3 8 Debit card_medium
+e 3 9 Credit card_medium
+e 4 3 ACH_large
+e 5 3 Credit card_medium
+t # 2175181157
+v 0 UK
+v 1 UK
+e 0 1 ACH_medium
+t # 2189916505
+v 0 UK
+v 1 UK
+v 2 UK
+v 3 UK
+v 4 UK
+v 5 UK
+v 6 UK
+v 7 UK
+v 8 UK
+e 0 6 Credit card_small
+e 0 7 Credit card_medium
+e 0 8 Credit card_small
+e 1 0 Cheque_medium
+e 1 2 ACH_large
+e 1 3 Debit card_large
+e 1 4 ACH_large
+e 1 5 Cheque_medium
+e 2 7 Debit card_large
+e 3 7 Cheque_large
+e 4 7 Credit card_medium
+e 5 7 Debit card_medium
+t # 2202812137
+v 0 UK
+v 1 UK
+e 0 1 Cheque_medium
+t # 2204955446
+v 0 UK
+v 1 UK
+v 2 Mexico
+v 3 UK
+e 0 2 Cross-border_medium
+e 0 3 Debit card_large
+e 1 0 Credit card_medium
+t # 2257253852
+v 0 UK
+v 1 UK
+v 2 UK
+e 0 1 Debit card_large
+e 0 2 Credit card_medium
+t # 2257483466
+v 0 UK
+v 1 UK
+e 0 1 Cheque_small
+t # 2267168718
+v 0 UK
+v 1 UK
+e 0 1 Debit card_medium
+t # 2286671069
+v 0 UK
+v 1 Morocco
+v 2 UK
+e 0 1 Cross-border_large
+e 0 2 Credit card_large
+t # 2320737298
+v 0 UK
+v 1 UK
+v 2 UK
+e 0 1 Debit card_medium
+e 0 2 Credit card_large
+t # 2390536562
+v 0 UK
+v 1 UK
+e 0 1 ACH_medium
+t # 2412719342
+v 0 UK
+v 1 UK
+v 2 UK
+v 3 UK
+e 0 2 Debit card_large
+e 1 2 Cheque_medium
+e 2 3 Credit card_medium
+t # 2416180733
+v 0 UK
+v 1 UK
+v 2 Turkey
+v 3 UK
+v 4 UK
+v 5 UK
+e 0 1 Credit card_large
+e 0 2 Cross-border_medium
+e 0 3 Cheque_large
+e 0 4 Debit card_medium
+e 0 5 ACH_medium
+t # 2420319483
+v 0 UK
+v 1 UK
+v 2 UK
+v 3 UK
+e 0 2 Credit card_small
+e 0 3 Debit card_medium
+e 1 0 Credit card_medium
+t # 2457204935
+v 0 UK
+v 1 UK
+v 2 UK
+e 0 1 Debit card_large
+e 1 2 ACH_medium
+t # 2488978735
+v 0 UK
+v 1 UK
+e 0 1 Cheque_medium
+t # 2524641967
+v 0 UK
+v 1 UK
+v 2 UK
+v 3 UK
+v 4 UK
+e 0 2 Debit card_medium
+e 0 3 Cheque_large
+e 0 4 Credit card_large
+e 1 0 Cross-border_medium
+e 1 0 Cross-border_medium
+t # 2530062431
+v 0 UK
+v 1 UK
+e 0 1 Credit card_medium
+t # 2534644942
+v 0 UK
+v 1 UK
+v 2 UK
+e 0 2 Cheque_medium
+e 1 0 Cash Deposit_medium
+t # 2540502229
+v 0 UK
+v 1 UK
+v 2 UK
+v 3 UK
+e 0 1 ACH_medium
+e 1 2 Cash Withdrawal_small
+e 1 3 Debit card_large
+t # 2545450931
+v 0 UK
+v 1 UK
+v 2 UK
+e 0 1 Cheque_medium
+e 0 2 ACH_small
+t # 2599640223
+v 0 UK
+v 1 UK
+v 2 UK
+v 3 UK
+v 4 Italy
+v 5 UK
+e 0 3 Credit card_medium
+e 0 3 Debit card_medium
+e 0 4 Cross-border_medium
+e 1 0 ACH_large
+e 1 5 Debit card_large
+e 2 1 Credit card_large
+t # 2636186377
+v 0 UK
+v 1 UK
+v 2 Switzerland
+v 3 UK
+v 4 UK
+e 0 3 ACH_medium
+e 0 2 Cross-border_very_large
+e 1 2 Cheque_large
+e 2 4 Cross-border_very_large
+t # 2696319491
+v 0 UK
+v 1 UK
+e 0 1 ACH_medium
+t # 2747769804
+v 0 UK
+v 1 UK
+v 2 UK
+e 0 1 Cheque_large
+e 1 2 ACH_small
+t # 2749073428
+v 0 UK
+v 1 UK
+v 2 UK
+e 0 1 Debit card_medium
+e 0 2 ACH_medium
+t # 2752081759
+v 0 UK
+v 1 UK
+v 2 UK
+e 0 1 ACH_medium
+e 1 2 Debit card_small
+t # 2757911642
+v 0 UK
+v 1 Turkey
+v 2 UK
+e 0 1 Cross-border_medium
+e 0 2 ACH_medium
+t # 2767732393
+v 0 UK
+v 1 UK
+v 2 UK
+v 3 UK
+v 4 UK
+e 0 1 Credit card_large
+e 1 2 ACH_medium
+e 1 3 Credit card_large
+e 1 4 Credit card_medium
+t # 2785730344
+v 0 UK
+v 1 UK
+v 2 UK
+e 0 1 Debit card_small
+e 0 2 Debit card_medium
+t # 2807558452
+v 0 UK
+v 1 UK
+v 2 UK
+v 3 UK
+e 0 2 Credit card_medium
+e 0 3 Credit card_small
+e 1 0 Credit card_medium
+t # 2826369480
+v 0 UK
+v 1 Mexico
+e 0 1 Cross-border_medium
+t # 2850558914
+v 0 UK
+v 1 UK
+e 0 1 ACH_large
+t # 2867017395
+v 0 UK
+v 1 UK
+v 2 UK
+v 3 UK
+v 4 Netherlands
+v 5 UK
+v 6 UK
+v 7 Austria
+v 8 UK
+v 9 UK
+v 10 UK
+v 11 UK
+v 12 UK
+v 13 UK
+v 14 UK
+v 15 UK
+v 16 UK
+v 17 UK
+v 18 UK
+v 19 UK
+v 20 UK
+v 21 UK
+v 22 Albania
+v 23 UK
+v 24 UK
+v 25 UK
+v 26 UK
+v 27 UK
+v 28 UK
+v 29 UK
+v 30 UK
+v 31 UK
+v 32 UK
+v 33 Germany
+v 34 UK
+v 35 UK
+v 36 UK
+v 37 UK
+v 38 UK
+v 39 UK
+v 40 Netherlands
+e 0 38 Credit card_medium
+e 1 38 ACH_medium
+e 2 38 Credit card_medium
+e 3 38 Debit card_medium
+e 4 38 Cross-border_medium
+e 5 38 Cheque_medium
+e 6 38 Credit card_medium
+e 7 38 Cross-border_medium
+e 8 38 ACH_medium
+e 9 38 Cheque_medium
+e 10 38 Debit card_medium
+e 11 39 Credit card_small
+e 11 40 Cross-border_small
+e 11 38 Cross-border_medium
+e 12 38 Credit card_medium
+e 13 38 Credit card_medium
+e 14 38 ACH_medium
+e 15 38 Credit card_medium
+e 16 38 ACH_large
+e 17 38 Cheque_medium
+e 18 38 ACH_medium
+e 19 38 Cross-border_medium
+e 20 38 Credit card_medium
+e 21 38 ACH_large
+e 22 38 Cross-border_large
+e 23 38 Credit card_large
+e 24 38 ACH_large
+e 25 38 Credit card_medium
+e 26 38 ACH_medium
+e 27 38 Credit card_medium
+e 28 38 Credit card_large
+e 29 38 ACH_large
+e 30 38 Cheque_medium
+e 31 38 Credit card_large
+e 32 38 Credit card_medium
+e 33 38 Cross-border_medium
+e 34 38 Cheque_medium
+e 35 38 Credit card_large
+e 36 38 ACH_medium
+e 37 38 Cheque_large
+t # 2938626468
+v 0 UK
+v 1 UK
+v 2 UK
+v 3 UK
+v 4 UK
+v 5 UK
+v 6 UK
+v 7 Morocco
+v 8 UK
+v 9 UK
+v 10 UK
+v 11 UK
+v 12 UK
+v 13 UK
+v 14 UK
+v 15 UK
+v 16 UK
+v 17 UK
+v 18 UK
+v 19 UK
+v 20 UK
+v 21 UK
+v 22 UK
+v 23 UK
+v 24 UK
+v 25 UK
+v 26 UK
+v 27 UK
+v 28 UK
+v 29 UK
+v 30 UAE
+v 31 UK
+v 32 UK
+v 33 UK
+v 34 UK
+v 35 Morocco
+v 36 UK
+v 37 UK
+v 38 Morocco
+v 39 UK
+e 0 38 Cross-border_medium
+e 1 38 Cross-border_medium
+e 2 38 Cross-border_medium
+e 3 38 Cross-border_medium
+e 4 38 Cross-border_medium
+e 5 38 Cross-border_medium
+e 6 38 Cross-border_medium
+e 7 38 Cheque_medium
+e 8 38 Cross-border_medium
+e 9 38 Cross-border_medium
+e 10 38 Cross-border_medium
+e 11 38 Cross-border_medium
+e 12 38 Cross-border_medium
+e 13 38 Cross-border_medium
+e 14 38 Cross-border_medium
+e 15 38 Cross-border_medium
+e 16 38 Cross-border_medium
+e 16 39 Debit card_small
+e 17 38 Cross-border_medium
+e 18 38 Cross-border_medium
+e 19 38 Cross-border_medium
+e 20 38 Cross-border_medium
+e 21 38 Cross-border_medium
+e 22 38 Cross-border_medium
+e 23 38 Cross-border_medium
+e 24 38 Cross-border_medium
+e 25 38 Cross-border_medium
+e 26 38 Cross-border_medium
+e 27 38 Cross-border_medium
+e 28 38 Cross-border_medium
+e 29 38 Cross-border_medium
+e 30 38 Cross-border_medium
+e 31 38 Cross-border_medium
+e 32 38 Cross-border_medium
+e 33 38 Cross-border_medium
+e 34 38 Cross-border_medium
+e 35 38 Debit card_medium
+e 36 38 Cross-border_medium
+e 37 38 Cross-border_medium
+t # 2957042173
+v 0 UK
+v 1 UK
+v 2 UK
+v 3 UK
+v 4 UK
+v 5 UK
+v 6 UK
+v 7 UK
+v 8 France
+v 9 UK
+e 0 5 Cheque_medium
+e 0 1 ACH_medium
+e 0 6 Credit card_medium
+e 0 7 Cheque_medium
+e 1 8 Cross-border_medium
+e 1 9 Credit card_medium
+e 2 0 Cheque_large
+e 3 0 ACH_large
+e 4 0 Credit card_medium
+t # 2994919804
+v 0 UK
+v 1 UK
+e 0 1 Debit card_medium
+t # 3026100837
+v 0 UK
+v 1 UK
+v 2 UK
+e 0 1 Cheque_small
+e 0 2 Cheque_medium
+t # 3130936563
+v 0 UK
+v 1 UK
+v 2 UK
+v 3 UK
+v 4 Turkey
+v 5 Italy
+v 6 UK
+v 7 UK
+e 0 3 Debit card_large
+e 0 4 Cross-border_medium
+e 0 5 Cross-border_large
+e 0 6 ACH_medium
+e 0 7 Cheque_large
+e 1 3 Credit card_medium
+e 1 4 Cross-border_large
+e 1 5 Cross-border_large
+e 1 7 Cheque_large
+e 2 7 Debit card_large
+t # 3180939545
+v 0 UK
+v 1 UK
+v 2 UK
+v 3 UK
+v 4 UK
+v 5 UK
+v 6 UK
+v 7 UK
+v 8 UK
+v 9 UK
+v 10 UK
+v 11 UK
+v 12 Mexico
+v 13 UK
+v 14 UK
+e 0 9 Debit card_medium
+e 1 2 Cash Deposit_medium
+e 1 10 ACH_medium
+e 2 0 Credit card_large
+e 2 11 Debit card_medium
+e 2 12 Cross-border_large
+e 2 6 Cross-border_medium
+e 2 13 Cross-border_large
+e 3 2 Cash Deposit_large
+e 4 13 Cheque_large
+e 5 2 Cash Deposit_large
+e 6 14 ACH_large
+e 7 13 ACH_medium
+e 8 2 Cash Deposit_large
+t # 3203640881
+v 0 UK
+v 1 UK
+v 2 UK
+v 3 UK
+v 4 UK
+v 5 Pakistan
+v 6 UK
+v 7 UK
+v 8 UK
+v 9 UK
+e 0 1 ACH_medium
+e 1 5 Cross-border_large
+e 1 6 Debit card_medium
+e 1 7 Debit card_large
+e 1 8 Credit card_large
+e 2 1 ACH_medium
+e 2 9 Cheque_small
+e 3 1 Cheque_medium
+e 4 1 ACH_large
+t # 3281884494
+v 0 UK
+v 1 UK
+v 2 UK
+v 3 UK
+v 4 UK
+e 0 1 ACH_medium
+e 0 2 ACH_medium
+e 0 3 Cheque_large
+e 0 4 Credit card_medium
+t # 3282853654
+v 0 UK
+v 1 Spain
+v 2 UK
+e 0 1 Cross-border_medium
+e 0 2 Debit card_medium
+t # 3332417628
+v 0 UK
+v 1 UK
+e 0 1 Cash Withdrawal_small
+t # 3375443126
+v 0 UK
+v 1 UK
+v 2 UK
+e 0 1 ACH_large
+e 1 2 Credit card_small
+t # 3428401141
+v 0 UK
+v 1 UK
+v 2 UK
+v 3 UK
+v 4 UK
+v 5 UK
+v 6 UK
+v 7 UK
+v 8 UK
+e 0 7 ACH_medium
+e 1 8 Cash Withdrawal_small
+e 1 7 Cheque_medium
+e 2 7 Credit card_large
+e 3 7 Credit card_medium
+e 4 7 ACH_large
+e 5 7 Cheque_medium
+e 6 7 Credit card_large
+t # 3505701699
+v 0 UK
+v 1 UK
+e 0 1 Debit card_medium
+t # 3526097821
+v 0 UK
+v 1 UK
+v 2 UK
+v 3 UK
+e 0 2 Credit card_medium
+e 0 3 ACH_medium
+e 1 0 Credit card_large
+t # 3534391988
+v 0 UK
+v 1 UK
+v 2 UK
+v 3 UK
+e 0 2 ACH_medium
+e 0 3 Credit card_medium
+e 1 0 Debit card_large
+t # 3541733177
+v 0 UK
+v 1 UK
+e 0 1 Debit card_medium
+t # 3610749496
+v 0 UK
+v 1 UK
+e 0 1 ACH_medium
+t # 3621927221
+v 0 UK
+v 1 UK
+v 2 UK
+v 3 Morocco
+v 4 UK
+v 5 Nigeria
+v 6 UAE
+v 7 Nigeria
+v 8 Mexico
+v 9 Pakistan
+e 0 3 Cross-border_small
+e 0 4 ACH_small
+e 0 5 Cross-border_small
+e 0 6 Cross-border_medium
+e 0 7 Cross-border_medium
+e 0 2 ACH_large
+e 0 8 Cross-border_small
+e 0 9 Cross-border_medium
+e 1 0 Cheque_large
+e 2 0 ACH_medium
+t # 3635233887
+v 0 UK
+v 1 UK
+v 2 UK
+e 0 2 ACH_small
+e 1 0 ACH_medium
+t # 3639611600
+v 0 UK
+v 1 UK
+e 0 1 Credit card_large
+t # 3695545812
+v 0 UK
+v 1 UK
+v 2 UK
+e 0 1 ACH_medium
+e 0 2 Credit card_large
+t # 3717802726
+v 0 UK
+v 1 UK
+v 2 UK
+e 0 1 Cheque_small
+e 0 2 Cheque_medium
+t # 3720919527
+v 0 UK
+v 1 UK
+v 2 UK
+v 3 Albania
+v 4 USA
+v 5 UK
+v 6 UK
+v 7 Nigeria
+v 8 UK
+v 9 UK
+v 10 UK
+v 11 UK
+v 12 UK
+v 13 UK
+v 14 UK
+v 15 UK
+v 16 UK
+v 17 UK
+v 18 USA
+v 19 UK
+v 20 UK
+v 21 UK
+v 22 UK
+v 23 UK
+v 24 UK
+v 25 UK
+v 26 UK
+e 0 25 Debit card_medium
+e 1 25 ACH_medium
+e 2 25 Cheque_medium
+e 3 25 Cross-border_medium
+e 4 25 Cross-border_medium
+e 4 26 ACH_medium
+e 5 25 ACH_medium
+e 6 25 ACH_medium
+e 7 25 Cross-border_medium
+e 8 25 Cheque_medium
+e 9 25 Debit card_medium
+e 10 25 Cheque_medium
+e 11 25 Cross-border_medium
+e 12 25 Debit card_medium
+e 13 25 Cheque_medium
+e 14 25 Debit card_medium
+e 15 25 Cheque_medium
+e 16 25 Debit card_medium
+e 17 25 Cheque_medium
+e 18 25 Cross-border_medium
+e 19 25 Credit card_medium
+e 20 25 ACH_medium
+e 21 25 Credit card_medium
+e 22 25 Debit card_medium
+e 23 25 Cheque_medium
+e 24 25 ACH_medium
+t # 3723377899
+v 0 UK
+v 1 UK
+v 2 UK
+v 3 UK
+e 0 2 Cheque_medium
+e 0 3 ACH_small
+e 1 0 Cash Deposit_small
+t # 3765235312
+v 0 UK
+v 1 UK
+v 2 UK
+e 0 1 Cross-border_medium
+e 1 2 Cheque_medium
+t # 3790547430
+v 0 Netherlands
+v 1 UK
+e 0 1 Cross-border_large
+t # 3799655774
+v 0 UK
+v 1 UK
+v 2 UK
+v 3 UK
+v 4 UK
+e 0 4 Credit card_medium
+e 1 4 Credit card_medium
+e 2 4 Credit card_medium
+e 2 4 Cheque_medium
+e 3 4 Credit card_medium
+t # 3800340247
+v 0 UK
+v 1 UK
+v 2 UK
+e 0 2 ACH_medium
+e 1 0 Cheque_large
+t # 3805436094
+v 0 UK
+v 1 UK
+v 2 UK
+v 3 UK
+e 0 2 Debit card_large
+e 1 2 Cheque_medium
+e 2 3 Cheque_large
+t # 3840731662
+v 0 UK
+v 1 UK
+v 2 UK
+v 3 Pakistan
+e 0 3 Cross-border_medium
+e 1 0 Credit card_medium
+e 2 0 Cash Deposit_medium
+t # 3845564127
+v 0 UK
+v 1 UK
+v 2 UK
+e 0 2 Cheque_large
+e 1 0 Cash Deposit_small
+t # 3857975369
+v 0 UK
+v 1 UK
+v 2 UK
+e 0 1 ACH_medium
+e 0 2 Debit card_large
+t # 3898972734
+v 0 UK
+v 1 UK
+v 2 UK
+v 3 UK
+e 0 2 ACH_medium
+e 0 3 Cheque_small
+e 1 0 Cross-border_large
+t # 3904913992
+v 0 UK
+v 1 UK
+e 0 1 Debit card_medium
+t # 3933129163
+v 0 UK
+v 1 UAE
+v 2 Pakistan
+v 3 UK
+v 4 Mexico
+v 5 UK
+v 6 Austria
+v 7 Austria
+v 8 Turkey
+e 0 1 Cross-border_medium
+e 0 2 Cross-border_medium
+e 0 3 Debit card_large
+e 0 4 Cross-border_medium
+e 0 5 Debit card_medium
+e 0 6 Cross-border_large
+e 0 7 Cross-border_small
+e 0 8 Cross-border_large
+t # 3941416075
+v 0 UK
+v 1 UAE
+e 0 1 Cross-border_medium
+t # 3966784312
+v 0 UK
+v 1 UK
+v 2 UK
+v 3 UK
+v 4 UK
+e 0 1 Credit card_medium
+e 0 2 Debit card_small
+e 0 3 Credit card_medium
+e 0 4 Debit card_medium
+t # 3985864021
+v 0 Mexico
+v 1 UK
+v 2 UK
+e 0 1 Cross-border_medium
+e 0 2 Cross-border_medium
+t # 3989392203
+v 0 UK
+v 1 UK
+v 2 UK
+v 3 UK
+e 0 2 Debit card_medium
+e 0 3 ACH_medium
+e 1 0 Debit card_medium
+t # 4014118871
+v 0 UK
+v 1 UK
+v 2 UK
+v 3 UK
+v 4 UK
+v 5 UK
+v 6 UK
+v 7 UK
+v 8 UK
+e 0 2 Debit card_medium
+e 0 4 ACH_large
+e 0 6 Debit card_large
+e 1 4 Cheque_medium
+e 2 7 ACH_medium
+e 3 4 ACH_medium
+e 4 7 Debit card_large
+e 4 8 Credit card_small
+e 5 4 Debit card_medium
+t # 4024012223
+v 0 UK
+v 1 UK
+v 2 UK
+e 0 1 Cheque_medium
+e 0 2 Cash Withdrawal_small
+t # 4029236889
+v 0 UK
+v 1 UK
+v 2 UK
+v 3 UK
+e 0 1 Credit card_medium
+e 0 2 ACH_large
+e 0 3 Credit card_medium
+t # 4031887094
+v 0 UK
+v 1 UK
+v 2 UK
+e 0 1 Debit card_medium
+e 1 2 Debit card_large
+t # 4034288459
+v 0 UK
+v 1 UK
+v 2 UK
+e 0 2 Cheque_medium
+e 1 2 ACH_medium
+t # 4073241270
+v 0 UK
+v 1 UK
+v 2 UK
+v 3 UK
+v 4 UK
+v 5 UK
+e 0 1 ACH_medium
+e 0 2 Debit card_small
+e 0 3 Credit card_large
+e 0 4 Debit card_medium
+e 0 5 ACH_large
+t # 4085477045
+v 0 UK
+v 1 France
+e 0 1 Cross-border_large
+t # 4093040005
+v 0 UK
+v 1 UK
+v 2 UK
+v 3 UK
+v 4 UK
+e 0 3 Debit card_medium
+e 0 4 Cheque_medium
+e 1 0 Debit card_medium
+e 2 0 Cheque_medium
+t # 4115594299
+v 0 UK
+v 1 UK
+v 2 UK
+v 3 UAE
+v 4 UK
+v 5 UK
+v 6 UK
+v 7 UK
+v 8 UK
+v 9 UK
+v 10 UK
+v 11 UK
+v 12 UK
+v 13 UK
+v 14 UK
+v 15 UK
+v 16 UK
+v 17 UK
+v 18 Mexico
+v 19 UK
+v 20 UK
+v 21 UK
+v 22 Netherlands
+v 23 UK
+v 24 UK
+v 25 UK
+v 26 UK
+e 0 25 Debit card_medium
+e 1 25 Debit card_medium
+e 2 25 Debit card_medium
+e 3 25 Cross-border_medium
+e 4 26 Debit card_large
+e 4 25 Debit card_medium
+e 5 25 Cheque_medium
+e 6 25 ACH_medium
+e 7 25 Cheque_medium
+e 8 25 Cheque_medium
+e 9 25 ACH_medium
+e 10 25 Cheque_medium
+e 11 25 Cheque_medium
+e 12 25 Debit card_medium
+e 13 25 Cheque_medium
+e 14 25 Credit card_medium
+e 15 25 Cheque_medium
+e 16 25 ACH_medium
+e 17 25 ACH_medium
+e 18 25 Cross-border_medium
+e 19 25 Credit card_medium
+e 20 25 Credit card_medium
+e 21 25 Debit card_medium
+e 22 25 Cross-border_medium
+e 23 25 Debit card_medium
+e 24 25 Cheque_medium
+t # 4123133088
+v 0 UK
+v 1 UK
+v 2 UK
+v 3 UK
+v 4 UK
+v 5 UK
+e 0 2 Credit card_large
+e 0 3 ACH_small
+e 0 4 Cheque_medium
+e 0 5 Debit card_large
+e 1 0 Debit card_medium
+e 1 0 ACH_medium
+t # 4170399326
+v 0 UK
+v 1 UK
+v 2 UK
+v 3 UK
+v 4 UK
+v 5 UK
+v 6 UK
+v 7 UK
+v 8 UK
+v 9 UK
+v 10 UK
+v 11 UK
+v 12 UK
+v 13 UK
+v 14 UK
+v 15 UK
+v 16 UK
+v 17 France
+v 18 UK
+v 19 Mexico
+v 20 UK
+v 21 UK
+v 22 UK
+v 23 UK
+v 24 UK
+v 25 UK
+v 26 UK
+v 27 UK
+v 28 UK
+e 0 27 Cheque_medium
+e 1 27 Cheque_medium
+e 2 27 Cheque_medium
+e 3 27 Debit card_medium
+e 4 27 ACH_medium
+e 5 27 Cheque_medium
+e 6 27 Debit card_medium
+e 7 27 Debit card_medium
+e 8 28 Cheque_medium
+e 8 27 Credit card_medium
+e 9 27 Cheque_medium
+e 10 27 Cheque_medium
+e 11 27 Credit card_medium
+e 12 27 Credit card_medium
+e 13 27 Cheque_medium
+e 14 27 Credit card_medium
+e 15 27 Cheque_medium
+e 16 27 Credit card_medium
+e 17 27 Cross-border_medium
+e 18 27 ACH_medium
+e 19 27 Cross-border_medium
+e 20 27 ACH_medium
+e 21 27 Debit card_medium
+e 22 27 Debit card_medium
+e 23 27 ACH_medium
+e 24 27 Cheque_medium
+e 25 27 Cheque_medium
+e 26 27 Credit card_medium
+t # 4203598830
+v 0 UK
+v 1 UK
+v 2 UK
+e 0 1 Cheque_large
+e 0 2 ACH_medium
+t # 4214514263
+v 0 UK
+v 1 UK
+v 2 UK
+v 3 UK
+e 0 1 Credit card_medium
+e 1 2 Cheque_medium
+e 1 3 ACH_medium
+t # 4258900635
+v 0 UK
+v 1 UK
+v 2 UK
+v 3 UK
+e 0 1 Cheque_large
+e 0 2 Credit card_medium
+e 0 3 Credit card_large
+t # 4304585899
+v 0 UK
+v 1 UK
+v 2 UK
+v 3 UK
+v 4 UK
+e 0 1 ACH_medium
+e 1 2 Cash Withdrawal_small
+e 1 3 Credit card_medium
+e 1 4 Cheque_medium
+t # 4413964314
+v 0 UK
+v 1 UK
+v 2 UK
+v 3 UK
+e 0 1 ACH_medium
+e 0 2 Credit card_medium
+e 0 3 ACH_medium
+t # 4480813618
+v 0 UK
+v 1 UK
+v 2 UK
+e 0 1 Credit card_small
+e 0 2 Cheque_medium
+t # 4493958266
+v 0 UK
+v 1 UK
+v 2 UK
+e 0 1 ACH_small
+e 0 2 ACH_large
+e 0 2 Cheque_large
+t # 4560597290
+v 0 UK
+v 1 UK
+v 2 India
+e 0 1 Cheque_large
+e 0 2 Cross-border_large
+t # 4568629246
+v 0 UK
+v 1 UK
+e 0 1 Debit card_medium
+t # 4626471656
+v 0 UK
+v 1 UK
+v 2 UK
+v 3 UK
+v 4 UK
+v 5 UK
+v 6 UK
+v 7 UK
+e 0 5 Credit card_large
+e 1 4 Credit card_medium
+e 2 6 Debit card_medium
+e 2 4 Cross-border_medium
+e 3 4 Cheque_large
+e 4 7 ACH_large
+e 5 1 Credit card_medium
+e 5 2 Cross-border_medium
+e 5 3 ACH_large
+t # 4752487200
+v 0 UK
+v 1 UK
+v 2 UK
+e 0 1 Cheque_medium
+e 0 2 Cheque_medium
+t # 4766321610
+v 0 UK
+v 1 UK
+v 2 UK
+e 0 2 ACH_small
+e 1 0 Debit card_medium
+t # 4822469542
+v 0 UK
+v 1 UK
+v 2 UK
+v 3 UK
+v 4 UK
+e 0 3 Cheque_medium
+e 1 3 ACH_medium
+e 2 3 Credit card_large
+e 3 4 Credit card_small
+t # 4893716949
+v 0 UK
+v 1 UK
+v 2 UK
+v 3 UK
+v 4 UK
+v 5 UK
+v 6 UK
+v 7 Spain
+v 8 UK
+v 9 UK
+v 10 UK
+v 11 UK
+v 12 UK
+e 0 7 Debit card_large
+e 1 8 Debit card_medium
+e 1 7 ACH_large
+e 2 0 Cheque_medium
+e 2 1 Credit card_large
+e 2 9 Cheque_large
+e 2 10 ACH_medium
+e 2 3 Credit card_large
+e 2 4 Cheque_large
+e 2 5 Credit card_medium
+e 3 8 Debit card_medium
+e 3 11 ACH_medium
+e 3 12 Credit card_medium
+e 3 7 ACH_large
+e 4 7 Debit card_large
+e 5 7 ACH_large
+e 6 0 ACH_medium
+e 6 1 Credit card_large
+e 6 9 Debit card_medium
+e 6 3 Debit card_large
+e 6 4 Credit card_medium
+e 6 5 Cheque_medium
+t # 4936378728
+v 0 UK
+v 1 UK
+v 2 UK
+e 0 1 Debit card_large
+e 0 1 Cheque_large
+e 1 2 Cash Deposit_medium
+t # 5054061671
+v 0 UK
+v 1 UK
+v 2 UK
+v 3 UK
+v 4 UK
+v 5 UK
+v 6 UK
+v 7 Morocco
+v 8 UK
+v 9 UK
+v 10 UK
+v 11 UK
+v 12 UK
+v 13 UK
+v 14 UK
+v 15 UK
+v 16 UK
+v 17 UK
+v 18 UK
+v 19 UK
+v 20 UK
+v 21 UK
+v 22 UK
+v 23 UK
+v 24 UK
+v 25 UK
+v 26 UK
+v 27 UK
+v 28 UK
+v 29 UK
+v 30 UAE
+v 31 UK
+v 32 UK
+v 33 UK
+v 34 UK
+v 35 Morocco
+v 36 UK
+v 37 UK
+v 38 Morocco
+v 39 UK
+e 0 38 Cross-border_medium
+e 1 38 Cross-border_medium
+e 2 38 Cross-border_medium
+e 3 38 Cross-border_medium
+e 4 38 Cross-border_medium
+e 5 38 Cross-border_medium
+e 6 38 Cross-border_medium
+e 7 38 Cheque_medium
+e 8 38 Cross-border_medium
+e 9 38 Cross-border_medium
+e 10 38 Cross-border_medium
+e 11 38 Cross-border_medium
+e 12 38 Cross-border_medium
+e 13 38 Cross-border_medium
+e 14 38 Cross-border_medium
+e 15 38 Cross-border_medium
+e 16 38 Cross-border_medium
+e 17 38 Cross-border_medium
+e 18 38 Cross-border_medium
+e 19 38 Cross-border_medium
+e 20 38 Cross-border_medium
+e 21 38 Cross-border_medium
+e 22 38 Cross-border_medium
+e 22 39 Credit card_medium
+e 23 38 Cross-border_medium
+e 24 38 Cross-border_medium
+e 25 38 Cross-border_medium
+e 26 38 Cross-border_medium
+e 27 38 Cross-border_medium
+e 28 38 Cross-border_medium
+e 29 38 Cross-border_medium
+e 30 38 Cross-border_medium
+e 31 38 Cross-border_medium
+e 32 38 Cross-border_medium
+e 33 38 Cross-border_medium
+e 34 38 Cross-border_medium
+e 35 38 Debit card_medium
+e 36 38 Cross-border_medium
+e 37 38 Cross-border_medium
+t # 5097207315
+v 0 UK
+v 1 USA
+v 2 UK
+e 0 1 Cross-border_medium
+e 0 2 Cheque_medium
+t # 5245403384
+v 0 Turkey
+v 1 UK
+v 2 UK
+e 0 1 Cross-border_medium
+e 1 2 Cheque_medium
+t # 5311089132
+v 0 UK
+v 1 UK
+e 0 1 Debit card_medium
+t # 5313451472
+v 0 UK
+v 1 UK
+v 2 UK
+v 3 UK
+v 4 UK
+v 5 UK
+v 6 UK
+v 7 UK
+v 8 UK
+v 9 UK
+v 10 UK
+v 11 UK
+e 0 4 Credit card_large
+e 0 5 Credit card_medium
+e 0 6 Cheque_large
+e 0 7 Debit card_medium
+e 0 3 Credit card_medium
+e 0 8 Credit card_large
+e 0 9 Debit card_large
+e 1 8 Debit card_large
+e 2 4 Cheque_medium
+e 2 5 Debit card_large
+e 2 6 Credit card_medium
+e 2 7 Credit card_large
+e 2 10 Cheque_medium
+e 2 3 Debit card_large
+e 2 8 Debit card_medium
+e 2 9 Debit card_medium
+e 3 11 ACH_medium
+t # 5380335751
+v 0 UK
+v 1 UK
+v 2 Spain
+v 3 Mexico
+v 4 UK
+v 5 UK
+e 0 3 Cross-border_large
+e 0 4 ACH_large
+e 0 5 ACH_small
+e 1 0 ACH_medium
+e 1 0 Cheque_medium
+e 2 0 Cross-border_medium
+t # 5442384483
+v 0 UK
+v 1 UK
+v 2 UK
+v 3 UK
+e 0 1 Cheque_medium
+e 1 2 Credit card_medium
+e 1 2 Cheque_medium
+e 1 3 ACH_small
+t # 5461009928
+v 0 UK
+v 1 UK
+v 2 UK
+v 3 UK
+e 0 2 Debit card_large
+e 0 3 Debit card_small
+e 1 0 ACH_medium
+t # 5488982703
+v 0 UK
+v 1 UK
+v 2 UK
+v 3 UK
+v 4 UK
+e 0 1 Debit card_large
+e 1 2 ACH_large
+e 1 3 Debit card_small
+e 1 4 Debit card_medium
+t # 5497129515
+v 0 UK
+v 1 UK
+v 2 UK
+v 3 UK
+v 4 UK
+v 5 UK
+v 6 UK
+v 7 UK
+e 0 6 Cross-border_medium
+e 1 6 Debit card_large
+e 2 7 Cheque_medium
+e 2 6 Cross-border_medium
+e 3 0 Cross-border_large
+e 3 1 Cheque_large
+e 3 2 Cross-border_medium
+e 3 4 Cheque_large
+e 4 6 Credit card_large
+e 5 6 Credit card_large
+t # 5515288690
+v 0 UK
+v 1 UK
+e 0 1 Debit card_medium
+t # 5599904901
+v 0 UK
+v 1 UK
+e 0 1 Cheque_large
+t # 5617634406
+v 0 Italy
+v 1 UK
+v 2 UK
+v 3 UK
+e 0 1 ACH_medium
+e 0 2 Cross-border_medium
+e 0 2 Cross-border_medium
+e 0 3 Credit card_medium
+t # 5650887114
+v 0 UK
+v 1 UK
+e 0 1 ACH_large
+t # 5669473308
+v 0 UK
+v 1 UK
+v 2 UK
+e 0 1 Cash Withdrawal_small
+e 0 1 Cash Withdrawal_small
+e 0 1 Cash Withdrawal_small
+e 0 1 Cash Withdrawal_small
+e 0 1 Cash Withdrawal_small
+e 0 1 Cash Withdrawal_small
+e 0 1 Cash Withdrawal_small
+e 0 1 Cash Withdrawal_small
+e 0 1 Cash Withdrawal_small
+e 0 1 Cash Withdrawal_small
+e 0 2 Debit card_medium
+t # 5670315778
+v 0 UK
+v 1 UK
+v 2 UK
+v 3 UK
+e 0 2 Cheque_medium
+e 0 3 Cash Withdrawal_small
+e 1 0 ACH_medium
+t # 5679322872
+v 0 Austria
+v 1 UK
+e 0 1 Cross-border_medium
+t # 5745028084
+v 0 UK
+v 1 UK
+v 2 UK
+v 3 Austria
+v 4 UK
+v 5 Mexico
+v 6 UK
+v 7 Albania
+v 8 Albania
+v 9 Albania
+v 10 Austria
+v 11 Nigeria
+e 0 1 Cheque_large
+e 0 1 ACH_large
+e 1 3 Cross-border_large
+e 1 4 ACH_medium
+e 1 5 Cross-border_large
+e 1 6 Debit card_medium
+e 1 7 Cross-border_medium
+e 1 8 Cross-border_small
+e 1 9 Cross-border_medium
+e 1 10 Cross-border_medium
+e 1 11 Cross-border_medium
+e 2 1 Cheque_medium
+t # 5760603945
+v 0 UK
+v 1 UK
+e 0 1 ACH_large
+t # 5772429690
+v 0 UK
+v 1 UK
+v 2 UK
+v 3 UK
+v 4 UK
+v 5 UK
+v 6 Austria
+v 7 UK
+v 8 UK
+v 9 UK
+v 10 UK
+v 11 UK
+v 12 Turkey
+v 13 UK
+v 14 UK
+v 15 UK
+v 16 UK
+v 17 UK
+v 18 UK
+v 19 UK
+v 20 UK
+v 21 UK
+v 22 France
+v 23 UK
+v 24 UK
+v 25 UK
+v 26 UK
+v 27 UK
+v 28 UK
+v 29 UK
+v 30 Albania
+v 31 UK
+v 32 UK
+v 33 UK
+v 34 UK
+v 35 UK
+e 0 26 Cheque_medium
+e 1 26 Credit card_medium
+e 2 26 ACH_medium
+e 3 26 Credit card_medium
+e 4 26 Cheque_medium
+e 5 26 ACH_medium
+e 6 26 Cross-border_medium
+e 7 26 Cheque_medium
+e 8 26 Credit card_medium
+e 9 26 Debit card_medium
+e 10 26 Debit card_medium
+e 11 26 Credit card_medium
+e 12 26 Cross-border_medium
+e 13 26 Debit card_medium
+e 14 26 Credit card_medium
+e 15 26 ACH_medium
+e 16 34 Debit card_medium
+e 16 26 Credit card_medium
+e 17 26 Cheque_medium
+e 18 26 Cheque_medium
+e 19 26 Credit card_medium
+e 20 26 ACH_medium
+e 21 26 Credit card_medium
+e 22 26 Cross-border_medium
+e 23 26 Cheque_medium
+e 24 26 Cheque_medium
+e 25 26 Cheque_medium
+e 26 35 Cheque_small
+e 27 26 Cheque_medium
+e 28 26 ACH_medium
+e 29 26 Credit card_medium
+e 30 26 Cross-border_medium
+e 31 26 Debit card_medium
+e 32 26 Debit card_medium
+e 33 26 Debit card_medium
+t # 5817935007
+v 0 UK
+v 1 UK
+e 0 1 Cheque_large
+t # 5824079577
+v 0 UK
+v 1 UK
+v 2 UK
+v 3 Austria
+v 4 UK
+v 5 UK
+v 6 UK
+v 7 UK
+e 0 2 ACH_very_large
+e 0 3 Cross-border_very_large
+e 0 4 Credit card_very_large
+e 0 1 Debit card_large
+e 0 5 Cheque_very_large
+e 0 6 Debit card_large
+e 1 7 Credit card_medium
+t # 5849949036
+v 0 UK
+v 1 UK
+v 2 UK
+v 3 UK
+v 4 UK
+v 5 UK
+v 6 UK
+v 7 UK
+v 8 UK
+v 9 UK
+v 10 Mexico
+e 0 9 ACH_medium
+e 1 9 ACH_medium
+e 2 9 Credit card_large
+e 3 9 Cheque_large
+e 4 9 Debit card_large
+e 5 9 Cheque_medium
+e 6 7 Cheque_large
+e 7 10 Cross-border_medium
+e 7 9 Debit card_medium
+e 8 9 Debit card_large
+t # 5876118394
+v 0 UK
+v 1 UK
+v 2 Germany
+e 0 2 Cross-border_large
+e 1 0 Cheque_medium
+t # 5888673072
+v 0 UK
+v 1 UK
+e 0 1 Cash Withdrawal_small
+t # 5916232260
+v 0 UK
+v 1 UK
+v 2 UK
+v 3 UK
+v 4 UK
+e 0 2 Cheque_small
+e 0 3 Debit card_large
+e 0 4 Cheque_medium
+e 1 0 Cross-border_medium
+t # 5952861388
+v 0 UK
+v 1 Austria
+v 2 UK
+v 3 UK
+e 0 1 Debit card_medium
+e 1 2 Cross-border_medium
+e 1 3 Cheque_medium
+t # 6018648917
+v 0 UK
+v 1 India
+v 2 UK
+v 3 India
+v 4 Mexico
+v 5 UK
+v 6 UK
+v 7 UK
+v 8 Germany
+v 9 Nigeria
+v 10 Germany
+e 0 1 Cross-border_medium
+e 0 2 ACH_medium
+e 0 3 Cross-border_medium
+e 0 4 Cross-border_medium
+e 0 5 Credit card_medium
+e 0 6 Cheque_small
+e 0 7 Cheque_large
+e 0 8 Cross-border_medium
+e 0 9 Cross-border_medium
+e 0 10 Cross-border_medium
+t # 6019917057
+v 0 UK
+v 1 UK
+v 2 UK
+v 3 Albania
+e 0 2 Cheque_medium
+e 0 3 Cash Withdrawal_small
+e 0 3 Cash Withdrawal_small
+e 0 3 Cash Withdrawal_small
+e 0 3 Cash Withdrawal_small
+e 0 3 Cash Withdrawal_small
+e 0 3 Cash Withdrawal_small
+e 0 3 Cash Withdrawal_small
+e 0 3 Cash Withdrawal_small
+e 1 3 ACH_medium
+t # 6055833675
+v 0 UK
+v 1 UK
+e 0 1 ACH_small
+t # 6167953995
+v 0 UK
+v 1 UK
+v 2 UK
+e 0 1 Credit card_very_large
+e 0 2 Cheque_large
+t # 6219666393
+v 0 UK
+v 1 UK
+v 2 UK
+v 3 UK
+v 4 UK
+v 5 UK
+v 6 UK
+e 0 4 Cheque_large
+e 1 5 Debit card_small
+e 1 0 Cheque_medium
+e 1 6 Debit card_small
+e 2 0 ACH_large
+e 3 0 Debit card_medium
+t # 6265189499
+v 0 UK
+v 1 UK
+e 0 1 Cheque_large
+t # 6335356251
+v 0 UK
+v 1 UK
+v 2 UK
+e 0 2 Cheque_medium
+e 1 0 Cash Deposit_small
+t # 6364434730
+v 0 UK
+v 1 UK
+v 2 UK
+v 3 UK
+v 4 Turkey
+e 0 2 Debit card_small
+e 0 3 Cash Withdrawal_small
+e 0 4 Cross-border_small
+e 1 0 Debit card_medium
+t # 6388624371
+v 0 UK
+v 1 UK
+e 0 1 Credit card_medium
+t # 6402393774
+v 0 UK
+v 1 UK
+e 0 1 Cheque_medium
+t # 6442283170
+v 0 UK
+v 1 UK
+v 2 UK
+v 3 UK
+v 4 UK
+e 0 2 Debit card_medium
+e 0 3 Credit card_medium
+e 0 4 Cash Withdrawal_small
+e 1 0 Cross-border_large
+t # 6473923669
+v 0 UK
+v 1 UK
+e 0 1 Credit card_medium
+t # 6476703638
+v 0 UK
+v 1 UK
+v 2 UK
+e 0 1 ACH_large
+e 0 2 Cheque_medium
+t # 6480101076
+v 0 UK
+v 1 UK
+v 2 UK
+e 0 1 Cheque_large
+e 1 2 Credit card_medium
+t # 6553503463
+v 0 UK
+v 1 UK
+v 2 UK
+v 3 UK
+e 0 2 ACH_medium
+e 0 3 Debit card_medium
+e 1 0 ACH_large
+t # 6595724845
+v 0 UK
+v 1 UK
+e 0 1 Credit card_medium
+t # 6603499841
+v 0 UK
+v 1 UK
+v 2 UK
+e 0 1 Credit card_medium
+e 0 2 Cheque_medium
+t # 6657726238
+v 0 UK
+v 1 UK
+v 2 UK
+e 0 2 Credit card_large
+e 1 2 Cash Deposit_medium
+t # 6662756893
+v 0 UK
+v 1 UK
+v 2 UK
+v 3 UK
+v 4 UK
+e 0 1 ACH_medium
+e 0 3 ACH_medium
+e 1 4 Cash Withdrawal_small
+e 2 0 ACH_medium
+t # 6692244735
+v 0 UK
+v 1 UK
+v 2 UK
+v 3 UK
+v 4 UK
+v 5 UK
+v 6 UK
+e 0 1 ACH_large
+e 1 3 Cash Withdrawal_small
+e 1 4 ACH_medium
+e 1 5 Debit card_medium
+e 1 5 Cheque_medium
+e 1 6 Cheque_large
+e 2 1 Cheque_medium
+t # 6700207226
+v 0 UK
+v 1 UK
+v 2 UK
+e 0 1 Cheque_medium
+e 0 2 Cash Deposit_medium
+e 0 2 Cash Deposit_medium
+e 0 2 Cash Deposit_medium
+e 0 2 Cash Deposit_medium
+e 0 2 Cash Deposit_medium
+e 0 2 Cash Deposit_medium
+e 0 2 Cash Deposit_medium
+e 0 2 Cash Deposit_medium
+e 0 2 Cash Deposit_medium
+e 0 2 Cash Deposit_medium
+e 0 2 Cash Deposit_medium
+e 0 2 Cash Deposit_medium
+e 0 2 Cash Deposit_medium
+e 0 2 Cash Deposit_medium
+e 0 2 Cash Deposit_medium
+e 0 2 Cash Deposit_medium
+e 0 2 Cash Deposit_medium
+e 0 2 Cash Deposit_medium
+e 0 2 Cash Deposit_medium
+e 0 2 Cash Deposit_medium
+t # 6716346998
+v 0 UK
+v 1 UK
+v 2 UK
+v 3 UK
+v 4 UK
+v 5 USA
+v 6 UK
+v 7 UK
+e 0 1 Credit card_medium
+e 1 5 Cross-border_medium
+e 1 6 Cross-border_medium
+e 1 7 Cheque_medium
+e 2 1 Credit card_large
+e 3 1 ACH_medium
+e 4 1 Credit card_medium
+t # 6739215057
+v 0 India
+v 1 UK
+v 2 Spain
+v 3 UK
+e 0 1 Cross-border_medium
+e 1 2 Cross-border_medium
+e 1 3 Debit card_large
+t # 6795157974
+v 0 UK
+v 1 UK
+v 2 UK
+e 0 1 Cheque_medium
+e 0 2 Cheque_medium
+t # 6833076134
+v 0 UK
+v 1 UK
+e 0 1 Credit card_large
+t # 6850020731
+v 0 UK
+v 1 UK
+v 2 Japan
+v 3 UK
+e 0 1 Credit card_large
+e 0 2 Cross-border_medium
+e 0 3 Debit card_large
+t # 6924129926
+v 0 UK
+v 1 UK
+v 2 UK
+v 3 UK
+v 4 UK
+e 0 4 Credit card_medium
+e 1 4 Credit card_large
+e 2 4 Credit card_large
+e 3 4 Credit card_large
+t # 6944097914
+v 0 UK
+v 1 UK
+v 2 UK
+e 0 2 Cash Deposit_medium
+e 1 2 Cheque_medium
+t # 6944121116
+v 0 UK
+v 1 UK
+v 2 UK
+e 0 1 Cash Withdrawal_small
+e 0 1 Cash Withdrawal_small
+e 0 1 Cash Withdrawal_small
+e 0 1 Cash Withdrawal_small
+e 0 1 Cash Withdrawal_small
+e 0 1 Cash Withdrawal_small
+e 0 1 Cash Withdrawal_small
+e 0 1 Cash Withdrawal_small
+e 0 1 Cash Withdrawal_small
+e 0 1 Cash Withdrawal_small
+e 0 2 ACH_small
+t # 6970144725
+v 0 UK
+v 1 UK
+e 0 1 Cheque_large
+t # 6975882033
+v 0 UK
+v 1 UK
+e 0 1 Credit card_medium
+t # 7029537620
+v 0 UK
+v 1 UK
+e 0 1 Cheque_small
+t # 7060011330
+v 0 UK
+v 1 UK
+v 2 UAE
+v 3 Turkey
+e 0 1 Cash Deposit_medium
+e 1 2 Cross-border_medium
+e 1 3 Cross-border_medium
+t # 7112202907
+v 0 Italy
+v 1 UK
+v 2 UK
+v 3 UK
+v 4 UK
+e 0 1 Cross-border_medium
+e 1 2 Credit card_medium
+e 1 3 ACH_medium
+e 1 4 Cheque_small
+t # 7196738262
+v 0 UK
+v 1 UK
+v 2 UK
+e 0 2 Cash Deposit_medium
+e 1 2 Credit card_medium
+t # 7229211973
+v 0 UK
+v 1 UK
+v 2 UK
+v 3 UK
+e 0 2 Cheque_small
+e 0 3 ACH_small
+e 1 0 Credit card_large
+t # 7279067991
+v 0 UK
+v 1 UK
+v 2 UK
+v 3 UK
+e 0 2 Credit card_medium
+e 1 2 Debit card_large
+e 2 3 Cheque_large
+t # 7378741021
+v 0 UK
+v 1 UK
+v 2 UK
+v 3 UK
+v 4 UK
+e 0 1 Credit card_large
+e 1 2 Debit card_large
+e 1 3 Credit card_large
+e 1 4 Debit card_medium
+t # 7390289165
+v 0 UK
+v 1 UK
+v 2 UK
+v 3 UK
+e 0 1 Credit card_medium
+e 0 2 Cheque_large
+e 0 3 ACH_medium
+t # 7418635469
+v 0 UK
+v 1 UK
+e 0 1 Credit card_medium
+t # 7449847264
+v 0 UK
+v 1 UK
+v 2 UK
+v 3 UK
+e 0 2 Credit card_large
+e 1 2 Cheque_large
+e 2 3 Credit card_large
+t # 7508298158
+v 0 UK
+v 1 UK
+v 2 UK
+v 3 UK
+v 4 UK
+v 5 UK
+v 6 UK
+v 7 UK
+v 8 UK
+v 9 UK
+v 10 UK
+v 11 UK
+e 0 5 Debit card_large
+e 1 5 Debit card_medium
+e 2 9 Cheque_large
+e 3 2 Cheque_medium
+e 4 2 ACH_medium
+e 4 10 Credit card_medium
+e 4 5 Debit card_medium
+e 5 11 ACH_medium
+e 5 9 Credit card_large
+e 6 2 Debit card_medium
+e 7 2 ACH_large
+e 7 5 Debit card_medium
+e 8 5 ACH_medium
+t # 7580273159
+v 0 UK
+v 1 UK
+v 2 UK
+e 0 1 Credit card_medium
+e 0 2 ACH_medium
+t # 7635655629
+v 0 UK
+v 1 UK
+v 2 UK
+v 3 UK
+v 4 UK
+v 5 UK
+v 6 UK
+v 7 UK
+v 8 UK
+v 9 UK
+v 10 UK
+v 11 UK
+v 12 UK
+v 13 UK
+v 14 UK
+v 15 UK
+v 16 UK
+v 17 UK
+v 18 UK
+v 19 UK
+v 20 UK
+v 21 Spain
+v 22 UK
+v 23 UK
+v 24 UK
+v 25 UK
+v 26 UK
+v 27 UK
+v 28 UK
+v 29 UAE
+v 30 UK
+v 31 UK
+v 32 UK
+v 33 UK
+e 0 24 Cheque_medium
+e 1 24 Credit card_medium
+e 2 24 ACH_medium
+e 3 24 Credit card_medium
+e 4 24 ACH_medium
+e 5 24 Credit card_medium
+e 6 24 Credit card_medium
+e 7 24 Debit card_medium
+e 8 24 Credit card_medium
+e 9 24 Debit card_medium
+e 10 24 ACH_medium
+e 11 24 Debit card_medium
+e 12 24 Debit card_medium
+e 13 24 Cheque_medium
+e 14 24 ACH_medium
+e 15 24 Cheque_medium
+e 16 24 Credit card_medium
+e 17 24 ACH_medium
+e 18 24 Credit card_medium
+e 19 24 ACH_medium
+e 20 24 Cheque_medium
+e 21 24 Cross-border_medium
+e 22 24 Credit card_medium
+e 23 24 ACH_medium
+e 24 32 Cheque_medium
+e 25 33 ACH_medium
+e 25 24 Cheque_medium
+e 26 24 Cross-border_medium
+e 27 24 Cheque_medium
+e 28 24 Debit card_medium
+e 29 24 Cross-border_medium
+e 30 24 Debit card_medium
+e 31 24 ACH_medium
+t # 7655348639
+v 0 UK
+v 1 UK
+v 2 UK
+e 0 1 Credit card_medium
+e 1 2 Cash Withdrawal_small
+t # 7675848928
+v 0 UK
+v 1 UK
+v 2 UK
+v 3 UK
+e 0 1 Cheque_medium
+e 1 2 Cheque_medium
+e 1 3 Debit card_large
+t # 7767852235
+v 0 UK
+v 1 UK
+e 0 1 ACH_medium
+e 0 1 Debit card_medium
+t # 7799190371
+v 0 UK
+v 1 UK
+v 2 UK
+e 0 2 Cash Deposit_large
+e 1 0 Cash Deposit_medium
+t # 7871039267
+v 0 UK
+v 1 UK
+e 0 1 Cheque_large
+t # 7878888253
+v 0 UK
+v 1 UK
+e 0 1 Cheque_large
+t # 7945218224
+v 0 UK
+v 1 UK
+e 0 1 Debit card_large
+t # 7979406195
+v 0 UK
+v 1 UK
+v 2 UK
+e 0 1 Debit card_small
+e 0 2 ACH_large
+t # 8020441864
+v 0 UK
+v 1 UK
+e 0 1 Credit card_medium
+t # 8028031164
+v 0 UK
+v 1 UK
+v 2 UK
+v 3 UK
+v 4 UK
+v 5 UK
+v 6 UK
+v 7 UK
+v 8 UK
+v 9 Morocco
+v 10 Austria
+v 11 UK
+v 12 UK
+v 13 Nigeria
+v 14 UK
+v 15 UK
+v 16 USA
+v 17 UK
+v 18 UK
+v 19 UK
+v 20 UK
+v 21 UK
+v 22 UK
+v 23 UK
+v 24 UK
+v 25 UK
+v 26 UK
+v 27 UK
+v 28 UK
+e 0 27 Cheque_medium
+e 1 27 ACH_medium
+e 2 27 Debit card_medium
+e 3 27 Debit card_medium
+e 4 27 Debit card_medium
+e 5 27 ACH_medium
+e 6 27 Debit card_medium
+e 7 27 ACH_medium
+e 8 27 Credit card_medium
+e 9 27 Cross-border_medium
+e 10 27 Cross-border_medium
+e 11 27 Credit card_medium
+e 12 27 Credit card_medium
+e 13 27 Cross-border_medium
+e 14 27 Debit card_medium
+e 15 27 ACH_medium
+e 16 27 Cross-border_medium
+e 17 27 Debit card_medium
+e 18 27 Cheque_medium
+e 19 27 Credit card_medium
+e 20 28 ACH_small
+e 20 27 Cross-border_medium
+e 21 27 Debit card_medium
+e 22 27 Debit card_medium
+e 23 27 ACH_medium
+e 24 27 ACH_medium
+e 25 27 ACH_medium
+e 26 27 Debit card_medium
+t # 8065968408
+v 0 UK
+v 1 Spain
+v 2 UK
+e 0 1 Cross-border_medium
+e 0 2 Debit card_large
+t # 8071086102
+v 0 UK
+v 1 UK
+e 0 1 Cheque_very_large
+t # 8100175092
+v 0 UK
+v 1 UK
+e 0 1 Cheque_large
+t # 8147674863
+v 0 UK
+v 1 UK
+v 2 UK
+v 3 UK
+v 4 UK
+v 5 UK
+v 6 UK
+v 7 UK
+v 8 UK
+v 9 Netherlands
+v 10 UK
+v 11 UK
+v 12 UK
+e 0 4 Cheque_medium
+e 1 5 ACH_medium
+e 2 6 Debit card_large
+e 2 7 Debit card_medium
+e 2 5 ACH_large
+e 2 8 ACH_medium
+e 2 4 ACH_medium
+e 2 9 Cross-border_large
+e 2 10 Cheque_medium
+e 2 3 Cheque_large
+e 3 11 Cheque_large
+e 3 12 Credit card_large
+t # 8155316307
+v 0 UK
+v 1 UK
+v 2 UK
+v 3 UK
+e 0 1 ACH_medium
+e 0 2 ACH_medium
+e 0 3 ACH_medium
+t # 8170722976
+v 0 UK
+v 1 UK
+e 0 1 ACH_large
+t # 8208853675
+v 0 UK
+v 1 UK
+v 2 UK
+v 3 Japan
+v 4 UK
+v 5 UK
+v 6 UK
+v 7 UK
+v 8 UK
+v 9 UK
+v 10 UK
+v 11 UK
+v 12 Morocco
+v 13 UK
+v 14 UK
+e 0 4 Cheque_large
+e 1 4 Credit card_large
+e 2 4 Cheque_large
+e 3 4 Cross-border_medium
+e 4 13 ACH_medium
+e 5 4 ACH_medium
+e 6 4 ACH_large
+e 7 4 ACH_medium
+e 8 4 Cheque_large
+e 9 4 Credit card_large
+e 10 4 Credit card_medium
+e 10 14 Credit card_medium
+e 11 4 Debit card_large
+e 12 4 Cross-border_medium
+t # 8216892836
+v 0 UK
+v 1 UK
+e 0 1 Cheque_medium
+t # 8278960734
+v 0 UK
+v 1 UK
+e 0 1 Credit card_large
+t # 8289139941
+v 0 UK
+v 1 UK
+v 2 UK
+v 3 UK
+v 4 UK
+e 0 2 Cheque_medium
+e 0 3 Credit card_medium
+e 1 0 Cash Withdrawal_small
+e 1 0 Cash Withdrawal_small
+e 1 0 Cash Withdrawal_small
+e 1 0 Cash Withdrawal_small
+e 1 0 Cash Withdrawal_small
+e 1 0 Cash Withdrawal_small
+e 1 0 Cash Withdrawal_small
+e 1 0 Cash Withdrawal_small
+e 1 0 Cash Withdrawal_small
+e 1 0 Cash Withdrawal_small
+e 1 0 Cash Withdrawal_small
+e 1 0 Cash Withdrawal_small
+e 1 0 Cash Withdrawal_small
+e 1 0 Cash Withdrawal_small
+e 1 0 Cash Withdrawal_small
+e 1 0 Cash Withdrawal_small
+e 1 0 Cash Withdrawal_small
+e 1 0 Cash Withdrawal_small
+e 1 0 Cash Withdrawal_small
+e 1 0 Cash Withdrawal_small
+e 1 0 Cash Withdrawal_small
+e 1 0 Cash Withdrawal_small
+e 1 4 ACH_small
+t # 8316325524
+v 0 UK
+v 1 UK
+v 2 UK
+v 3 UK
+v 4 UK
+v 5 UK
+v 6 UK
+v 7 Italy
+v 8 Spain
+v 9 UK
+v 10 UK
+v 11 UK
+v 12 UK
+v 13 UK
+e 0 4 ACH_medium
+e 1 4 Debit card_medium
+e 2 4 Debit card_medium
+e 3 4 ACH_medium
+e 4 12 Credit card_medium
+e 5 4 ACH_medium
+e 6 4 Debit card_medium
+e 7 4 Cross-border_large
+e 8 4 Cross-border_medium
+e 9 4 Cheque_large
+e 9 13 Credit card_medium
+e 10 4 Debit card_large
+e 11 4 Debit card_medium
+t # 8336960748
+v 0 UK
+v 1 UK
+v 2 UK
+v 3 France
+e 0 1 Debit card_large
+e 0 2 Cheque_small
+e 0 3 Cross-border_large
+t # 8337461100
+v 0 UK
+v 1 UK
+v 2 UK
+e 0 2 Debit card_medium
+e 1 2 Debit card_medium
+t # 8363442662
+v 0 UK
+v 1 UK
+v 2 UK
+v 3 UK
+v 4 UK
+v 5 UK
+v 6 UK
+v 7 UK
+v 8 UK
+v 9 UK
+v 10 UK
+v 11 Mexico
+v 12 Austria
+v 13 UK
+e 0 4 Cash Deposit_medium
+e 1 4 Cash Deposit_medium
+e 2 4 Cash Deposit_medium
+e 3 4 Cash Deposit_large
+e 4 8 Cross-border_medium
+e 4 9 Credit card_medium
+e 4 6 Credit card_medium
+e 4 10 Debit card_medium
+e 4 11 Cross-border_large
+e 4 12 Cross-border_medium
+e 5 4 Cash Deposit_medium
+e 6 13 Cheque_large
+e 7 4 Cash Deposit_medium
+t # 8368325812
+v 0 Switzerland
+v 1 UK
+v 2 UK
+e 0 1 Cross-border_large
+e 0 2 Cross-border_medium
+t # 8371074038
+v 0 UK
+v 1 UK
+e 0 1 Cheque_medium
+t # 8379256821
+v 0 UK
+v 1 Switzerland
+v 2 UK
+v 3 Netherlands
+v 4 India
+v 5 UK
+v 6 UK
+v 7 Austria
+v 8 Spain
+v 9 UK
+v 10 UK
+v 11 Switzerland
+v 12 Japan
+v 13 UK
+v 14 UK
+v 15 UK
+v 16 UK
+v 17 UK
+v 18 UK
+v 19 UK
+v 20 Nigeria
+v 21 Pakistan
+v 22 UK
+v 23 UK
+v 24 UK
+v 25 UK
+v 26 UK
+v 27 UK
+v 28 UK
+v 29 UK
+e 0 28 Debit card_medium
+e 1 28 Cross-border_medium
+e 2 28 Credit card_medium
+e 3 28 Cross-border_medium
+e 4 28 Cross-border_medium
+e 5 28 Credit card_medium
+e 6 28 Debit card_medium
+e 7 28 Cross-border_medium
+e 8 28 Cross-border_medium
+e 9 28 ACH_medium
+e 10 28 ACH_medium
+e 11 28 Cross-border_medium
+e 12 28 Cross-border_medium
+e 13 28 Debit card_medium
+e 14 28 Credit card_medium
+e 15 28 Cheque_medium
+e 16 28 Credit card_medium
+e 17 28 Cheque_medium
+e 18 28 ACH_medium
+e 19 28 ACH_medium
+e 20 28 Cross-border_medium
+e 21 29 ACH_large
+e 21 28 Cross-border_medium
+e 22 28 Cheque_medium
+e 23 28 Credit card_medium
+e 24 28 Cheque_medium
+e 25 28 Debit card_medium
+e 26 28 Cheque_medium
+e 27 28 Cross-border_medium
+t # 8395050717
+v 0 USA
+v 1 UK
+v 2 UK
+v 3 UK
+v 4 UK
+e 0 1 Cross-border_medium
+e 1 3 Cross-border_medium
+e 1 4 Cheque_large
+e 2 1 Debit card_large
+t # 8450259736
+v 0 UK
+v 1 UK
+v 2 UK
+e 0 1 Debit card_medium
+e 0 2 Debit card_small
+t # 8467683478
+v 0 UK
+v 1 UK
+v 2 UK
+v 3 UAE
+v 4 UK
+v 5 UK
+v 6 UK
+v 7 UK
+v 8 UK
+v 9 UK
+v 10 UK
+v 11 UK
+v 12 UK
+v 13 UK
+v 14 Turkey
+v 15 UK
+e 0 14 Cross-border_medium
+e 1 14 Cross-border_medium
+e 2 14 Cross-border_medium
+e 3 14 Cross-border_medium
+e 4 14 Cross-border_medium
+e 5 14 Cross-border_medium
+e 6 14 Cross-border_medium
+e 7 14 Cross-border_medium
+e 8 14 Cross-border_medium
+e 9 14 Cross-border_medium
+e 10 14 Cross-border_medium
+e 11 14 Cross-border_medium
+e 12 15 Cheque_small
+e 12 14 Cross-border_medium
+e 13 14 Cross-border_medium
+t # 8504975976
+v 0 UK
+v 1 UK
+v 2 UK
+v 3 UK
+v 4 UK
+e 0 1 Credit card_medium
+e 1 3 Credit card_small
+e 1 4 Credit card_medium
+e 2 1 ACH_medium
+t # 8574265241
+v 0 UK
+v 1 UK
+v 2 UK
+v 3 UK
+e 0 3 ACH_medium
+e 1 0 Cross-border_medium
+e 2 0 Cross-border_large
+t # 8630252274
+v 0 UK
+v 1 UK
+v 2 Germany
+v 3 UK
+v 4 UK
+v 5 UK
+v 6 UK
+v 7 UK
+v 8 UK
+v 9 UK
+v 10 Netherlands
+v 11 Pakistan
+v 12 UK
+v 13 UK
+v 14 UK
+v 15 UK
+e 0 2 ACH_large
+e 1 2 Credit card_medium
+e 2 7 ACH_large
+e 2 8 Debit card_medium
+e 2 9 ACH_medium
+e 2 10 ACH_medium
+e 2 11 Cross-border_large
+e 2 12 Debit card_large
+e 2 13 Credit card_medium
+e 2 14 Cross-border_medium
+e 3 2 Debit card_large
+e 4 2 Cheque_medium
+e 5 2 ACH_large
+e 6 15 Cash Withdrawal_small
+e 6 2 ACH_medium
+t # 8707974901
+v 0 UK
+v 1 UK
+v 2 UK
+e 0 2 ACH_medium
+e 1 2 Debit card_large
+t # 8709401766
+v 0 UK
+v 1 Germany
+v 2 UK
+v 3 UK
+e 0 1 Cross-border_medium
+e 0 2 Credit card_medium
+e 0 3 Credit card_small
+t # 8720214820
+v 0 UK
+v 1 UK
+e 0 1 ACH_large
+t # 8756167682
+v 0 UK
+v 1 UK
+v 2 Turkey
+v 3 UK
+v 4 UK
+v 5 UK
+v 6 UK
+v 7 UK
+v 8 UK
+v 9 UK
+v 10 UK
+v 11 UK
+v 12 UK
+v 13 UK
+v 14 UK
+v 15 UK
+v 16 UK
+v 17 UK
+v 18 UK
+v 19 Austria
+v 20 Albania
+v 21 UK
+e 0 20 Cross-border_medium
+e 1 20 Cross-border_medium
+e 2 20 Cross-border_medium
+e 3 20 Cross-border_medium
+e 4 20 Cross-border_medium
+e 5 20 Cross-border_medium
+e 6 20 Cross-border_medium
+e 7 20 Cross-border_medium
+e 8 20 Cross-border_medium
+e 9 20 Cross-border_medium
+e 10 20 Cross-border_medium
+e 11 20 Cross-border_medium
+e 12 20 Cross-border_medium
+e 13 20 Cross-border_medium
+e 14 20 Cross-border_medium
+e 15 20 Cross-border_medium
+e 15 21 Cheque_medium
+e 16 20 Cross-border_medium
+e 17 20 Cross-border_medium
+e 18 20 Cross-border_medium
+e 19 20 Cross-border_medium
+t # 8798978569
+v 0 UK
+v 1 UK
+e 0 1 Cash Withdrawal_small
+t # 8862729752
+v 0 UK
+v 1 UK
+v 2 UK
+v 3 UK
+e 0 1 Cross-border_large
+e 1 2 ACH_medium
+e 1 3 Cheque_medium
+t # 8937492552
+v 0 UK
+v 1 UK
+e 0 1 Cheque_medium
+t # 9054939705
+v 0 UK
+v 1 UK
+v 2 UK
+v 3 UK
+v 4 UK
+e 0 3 Credit card_large
+e 1 3 Debit card_medium
+e 2 3 ACH_medium
+e 3 4 Debit card_medium
+t # 9065729463
+v 0 UK
+v 1 UK
+e 0 1 Cheque_medium
+t # 9078747653
+v 0 UK
+v 1 UK
+v 2 UK
+e 0 1 Debit card_large
+e 1 2 ACH_medium
+t # 9099037632
+v 0 UK
+v 1 UK
+e 0 1 Credit card_large
+t # 9105532779
+v 0 UK
+v 1 UK
+e 0 1 Cheque_large
+t # 9142335413
+v 0 UK
+v 1 UK
+v 2 UK
+e 0 2 Cheque_large
+e 1 0 Cheque_large
+t # 9161099388
+v 0 UK
+v 1 UK
+v 2 UK
+v 3 UK
+v 4 UK
+v 5 UK
+v 6 UK
+v 7 UK
+v 8 UK
+v 9 UK
+v 10 UK
+e 0 3 Debit card_medium
+e 0 4 Cheque_medium
+e 0 5 Cheque_large
+e 0 6 Credit card_medium
+e 0 7 Debit card_large
+e 0 8 Cheque_large
+e 0 1 Cheque_medium
+e 1 9 Credit card_medium
+e 1 10 Cheque_medium
+e 2 3 ACH_medium
+e 2 4 ACH_large
+e 2 5 Cheque_medium
+e 2 6 Credit card_large
+e 2 7 Debit card_medium
+e 2 8 Credit card_medium
+e 2 1 ACH_medium
+t # 9170333720
+v 0 UK
+v 1 UK
+e 0 1 Credit card_medium
+t # 9208767393
+v 0 UK
+v 1 UK
+v 2 UK
+e 0 2 Cheque_medium
+e 1 2 Credit card_medium
+t # 9216862356
+v 0 UK
+v 1 UK
+e 0 1 Credit card_large
+t # 9223218274
+v 0 UK
+v 1 UK
+v 2 UK
+v 3 UK
+v 4 Nigeria
+e 0 1 ACH_large
+e 1 2 ACH_medium
+e 1 3 Debit card_large
+e 1 4 Cross-border_medium
+t # 9231420658
+v 0 UK
+v 1 UK
+e 0 1 Debit card_large
+t # 9232697351
+v 0 UK
+v 1 UK
+v 2 UK
+v 3 UK
+v 4 UK
+e 0 1 Debit card_medium
+e 1 2 ACH_large
+e 1 3 Debit card_medium
+e 1 4 Credit card_medium
+t # 9232879360
+v 0 UK
+v 1 UK
+e 0 1 Cash Withdrawal_small
+t # 9247522622
+v 0 UK
+v 1 UK
+v 2 UK
+v 3 UAE
+v 4 UK
+e 0 1 Credit card_large
+e 0 2 Credit card_medium
+e 0 3 Cross-border_large
+e 0 4 ACH_medium
+t # 9263317344
+v 0 UK
+v 1 UK
+e 0 1 ACH_small
+e 0 1 Debit card_small
+t # 9272561701
+v 0 UK
+v 1 UK
+v 2 UK
+v 3 UK
+v 4 UK
+e 0 1 Debit card_medium
+e 1 2 Credit card_medium
+e 1 3 Debit card_medium
+e 1 4 Credit card_medium
+t # 9275346299
+v 0 UK
+v 1 UK
+v 2 UK
+v 3 UK
+e 0 1 Cheque_medium
+e 1 2 ACH_medium
+e 1 3 Credit card_medium
+t # 9289592164
+v 0 UK
+v 1 UK
+e 0 1 Cheque_medium
+t # 9304309002
+v 0 UK
+v 1 UK
+v 2 UK
+v 3 UK
+v 4 Morocco
+e 0 3 Credit card_medium
+e 0 4 Cross-border_medium
+e 1 0 Credit card_large
+e 2 0 Debit card_large
+t # 9360985764
+v 0 UK
+v 1 UK
+v 2 UK
+e 0 2 Debit card_medium
+e 1 0 Credit card_medium
+t # 9385999445
+v 0 UK
+v 1 UK
+v 2 UK
+e 0 1 Cross-border_medium
+e 1 2 Cheque_medium
+t # 9399285132
+v 0 UK
+v 1 UK
+v 2 UK
+v 3 UK
+e 0 1 Cash Withdrawal_small
+e 0 2 Credit card_large
+e 0 3 ACH_small
+t # 9446315287
+v 0 UK
+v 1 UK
+e 0 1 ACH_large
+t # 9457689103
+v 0 UK
+v 1 UK
+v 2 UK
+e 0 2 Credit card_medium
+e 1 2 Debit card_large
+t # 9592517554
+v 0 UK
+v 1 UK
+v 2 UK
+e 0 1 Cheque_medium
+e 1 2 ACH_medium
+t # 9593855252
+v 0 UK
+v 1 UK
+v 2 UK
+e 0 1 Cash Withdrawal_small
+e 0 1 Cash Withdrawal_small
+e 0 1 Cash Withdrawal_small
+e 0 1 Cash Withdrawal_small
+e 0 1 Cash Withdrawal_small
+e 0 1 Cash Withdrawal_small
+e 0 1 Cash Withdrawal_small
+e 0 1 Cash Withdrawal_small
+e 0 1 Cash Withdrawal_small
+e 0 1 Cash Withdrawal_small
+e 0 1 Cash Withdrawal_small
+e 0 1 Cash Withdrawal_small
+e 0 1 Cash Withdrawal_small
+e 0 1 Cash Withdrawal_small
+e 0 1 Cash Withdrawal_small
+e 0 1 Cash Withdrawal_small
+e 0 1 Cash Withdrawal_small
+e 0 1 Cash Withdrawal_small
+e 0 1 Cash Withdrawal_small
+e 0 1 Cash Withdrawal_small
+e 0 1 Cash Withdrawal_small
+e 0 2 Debit card_medium
+t # 9624361621
+v 0 UK
+v 1 UK
+v 2 UK
+e 0 1 Cash Withdrawal_small
+e 0 1 Cash Withdrawal_small
+e 0 1 Cash Withdrawal_small
+e 0 1 Cash Withdrawal_small
+e 0 1 Cash Withdrawal_small
+e 0 1 Cash Withdrawal_small
+e 0 1 Cash Withdrawal_small
+e 0 1 Cash Withdrawal_small
+e 0 1 Cash Withdrawal_small
+e 0 1 Cash Withdrawal_small
+e 0 1 Cash Withdrawal_small
+e 0 1 Cash Withdrawal_small
+e 0 1 Cash Withdrawal_small
+e 0 1 Cash Withdrawal_small
+e 0 1 Cash Withdrawal_small
+e 0 1 Cash Withdrawal_small
+e 0 1 Cash Withdrawal_small
+e 0 1 Cash Withdrawal_small
+e 0 1 Cash Withdrawal_small
+e 0 1 Cash Withdrawal_small
+e 0 1 Cash Withdrawal_small
+e 0 1 Cash Withdrawal_small
+e 0 1 Cash Withdrawal_small
+e 0 1 Cash Withdrawal_small
+e 0 2 Credit card_large
+t # 9707028392
+v 0 UK
+v 1 UK
+v 2 UK
+v 3 UK
+e 0 1 Cash Withdrawal_small
+e 0 2 Debit card_medium
+e 0 3 Debit card_medium
+t # 9731135926
+v 0 UK
+v 1 USA
+v 2 UK
+e 0 1 Cash Deposit_medium
+e 1 2 Cross-border_large
+t # 9875305912
+v 0 UK
+v 1 UK
+v 2 UK
+v 3 UK
+v 4 UK
+v 5 UK
+e 0 2 Cheque_medium
+e 1 2 Cash Deposit_small
+e 2 3 Cash Withdrawal_small
+e 2 4 Credit card_medium
+e 2 5 Cheque_medium
+t # 9894654412
+v 0 UK
+v 1 UK
+v 2 UK
+v 3 UK
+v 4 UK
+e 0 1 Credit card_large
+e 0 2 Debit card_medium
+e 0 3 ACH_medium
+e 0 4 Debit card_large
+t # 9923942837
+v 0 UK
+v 1 UK
+v 2 UK
+v 3 UK
+e 0 1 Debit card_large
+e 1 3 Cash Withdrawal_small
+e 1 3 Cash Withdrawal_small
+e 1 3 Cash Withdrawal_small
+e 1 3 Cash Withdrawal_small
+e 1 3 Cash Withdrawal_small
+e 1 3 Cash Withdrawal_small
+e 1 3 Cash Withdrawal_small
+e 1 3 Cash Withdrawal_small
+e 1 3 Cash Withdrawal_small
+e 1 3 Cash Withdrawal_small
+e 1 3 Cash Withdrawal_small
+e 1 3 Cash Withdrawal_small
+e 1 3 Cash Withdrawal_small
+e 1 3 Cash Withdrawal_small
+e 1 3 Cash Withdrawal_small
+e 1 3 Cash Withdrawal_small
+e 1 3 Cash Withdrawal_small
+e 1 3 Cash Withdrawal_small
+e 1 3 Cash Withdrawal_small
+e 1 3 Cash Withdrawal_small
+e 1 3 Cash Withdrawal_small
+e 2 1 Credit card_medium
+t # 9925794129
+v 0 UK
+v 1 UK
+v 2 UK
+v 3 UK
+e 0 1 Cheque_medium
+e 0 2 Credit card_large
+e 0 2 Cheque_large
+e 0 3 Cheque_large
+t # 9948105901
+v 0 UK
+v 1 UK
+v 2 UK
+v 3 UK
+e 0 2 Cross-border_large
+e 1 2 Cross-border_large
+e 2 3 Cash Withdrawal_small
+t # 9953013714
+v 0 UK
+v 1 UK
+v 2 UK
+v 3 UK
+v 4 UK
+v 5 UK
+e 0 1 Cheque_medium
+e 0 2 ACH_medium
+e 0 3 Debit card_medium
+e 0 4 Credit card_medium
+e 0 5 ACH_medium
